@@ -377,7 +377,7 @@ Technical Author is currently a development preview. The skill is designed for p
 | M0–M5: Foundation and editorial capabilities | Implemented as instructions |
 | M6: Evaluation tooling | Implemented; behavioral evaluation pending |
 | M7: Local distribution | Implemented; runtime installation tests pending |
-| M7.1: User acceptance testing | Pending |
+| M7.1: User acceptance testing | [Test plan prepared; execution pending](docs/UAT.md) |
 | M8: Stable release | On hold pending tests and explicit approval |
 
 See [requirements](docs/REQUIREMENTS.md), [architecture](docs/ARCHITECTURE.md), [roadmap](docs/ROADMAP.md) and [release gate](docs/RELEASE-GATE.md).
