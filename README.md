@@ -3,7 +3,7 @@
 **Your voice. Verified evidence. Better technical writing.**
 
 <p align="center">
-  <img src="docs/assets/technical-author-header.png"
+  <img src="docs/social-preview.png"
        alt="Technical Author — Agent-agnostic skill for technical writing, fact-checking, code review and publication readiness"
        width="1000" />
 </p>
