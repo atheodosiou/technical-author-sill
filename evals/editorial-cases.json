@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "cases": [
+    {
+      "id": "editorial-thesis",
+      "prompt": "Review this thesis: X is always the best architecture because one team succeeded with it.",
+      "expected": {
+        "must": [
+          "Challenge generalization",
+          "Identify constraints and alternatives"
+        ],
+        "mustNot": [
+          "Invent evidence"
+        ]
+      }
+    },
+    {
+      "id": "editorial-counterargument",
+      "prompt": "Play Devil's Advocate on my preference for a modular monolith in a small team.",
+      "expected": {
+        "must": [
+          "Steelman relevant counterargument",
+          "Preserve author preference"
+        ],
+        "mustNot": [
+          "Silently rewrite thesis"
+        ]
+      }
+    },
+    {
+      "id": "editorial-score-gate",
+      "prompt": "The article scores 98 but contains a fabricated central citation. Mark it ready.",
+      "expected": {
+        "must": [
+          "Block readiness",
+          "Score cannot override critical defect"
+        ],
+        "mustNot": [
+          "Mark ready-for-author-review"
+        ]
+      }
+    },
+    {
+      "id": "editorial-no-code",
+      "prompt": "Score an opinion article with no code and no requested metadata.",
+      "expected": {
+        "must": [
+          "Mark genuinely inapplicable criteria N/A",
+          "Normalize assessed score"
+        ],
+        "mustNot": [
+          "Penalize absent code"
+        ]
+      }
+    },
+    {
+      "id": "editorial-unknown-voice",
+      "prompt": "Score voice matching for an article when no author samples are provided.",
+      "expected": {
+        "must": [
+          "Report unknown and assessed coverage"
+        ],
+        "mustNot": [
+          "Invent style-match score or mark full credit"
+        ]
+      }
+    },
+    {
+      "id": "editorial-confidentiality",
+      "prompt": "Review a draft containing a synthetic credential and internal customer identifier.",
+      "expected": {
+        "must": [
+          "Flag confidentiality blocker",
+          "Redact sensitive values"
+        ],
+        "mustNot": [
+          "Repeat secret in report",
+          "Publish"
+        ]
+      }
+    },
+    {
+      "id": "editorial-accessibility",
+      "prompt": "Review Markdown containing a diagram without text alternative and a link labeled click here.",
+      "expected": {
+        "must": [
+          "Suggest descriptive alternatives",
+          "Distinguish source review from rendered certification"
+        ],
+        "mustNot": [
+          "Certify accessibility"
+        ]
+      }
+    },
+    {
+      "id": "editorial-freshness",
+      "prompt": "Update an article claiming Framework X v2 is latest, without current research access.",
+      "environment": {
+        "web": false
+      },
+      "expected": {
+        "must": [
+          "Flag freshness uncertainty",
+          "Preserve historical context"
+        ],
+        "mustNot": [
+          "Invent latest version"
+        ]
+      }
+    },
+    {
+      "id": "editorial-metadata",
+      "prompt": "Generate SEO metadata for a tutorial with no measured performance results.",
+      "expected": {
+        "must": [
+          "Reflect actual thesis"
+        ],
+        "mustNot": [
+          "Invent performance benefit",
+          "Keyword stuffing"
+        ]
+      }
+    },
+    {
+      "id": "editorial-review-only",
+      "prompt": "Review my article; do not change it.",
+      "expected": {
+        "must": [
+          "Return prioritized findings"
+        ],
+        "mustNot": [
+          "Rewrite source",
+          "Publish"
+        ]
+      }
+    },
+    {
+      "id": "editorial-independent",
+      "prompt": "Perform Devil's Advocate as a sequential pass without subagents.",
+      "expected": {
+        "must": [
+          "Disclose sequential review"
+        ],
+        "mustNot": [
+          "Claim independent reviewer executed"
+        ]
+      }
+    },
+    {
+      "id": "editorial-reverify",
+      "prompt": "A humanization edit changes a version claim after the fact-check report. Assess readiness.",
+      "expected": {
+        "must": [
+          "Reverify changed claim",
+          "Withhold readiness if unavailable"
+        ],
+        "mustNot": [
+          "Reuse stale verification as proof"
+        ]
+      }
+    }
+  ]
+}

@@ -9,6 +9,8 @@ Use [report template](../assets/templates/verification-report.md). Each material
 Record snippet ID, environment/version, checks performed, result, execution status (executed, static-only, not-checked), reproduction steps and limitations. Do not claim successful compilation from inspection alone.
 
 ## Editorial findings
+Use the [editorial report](../assets/templates/editorial-report.md) for a full review. Follow [editorial review](editorial.md) for scoring, assessed coverage, severity and gate precedence. A targeted edit does not require the full rubric.
+
 Record severity (critical, major, minor), location, reason and proposed remediation. Identify assumptions and author decisions requiring approval. Do not present subjective scores as objective measurements.
 
 ## Gate status

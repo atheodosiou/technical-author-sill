@@ -2,7 +2,7 @@
 name: technical-author
 description: Research, outline, write, rewrite, humanize, fact-check, and review technical articles, engineering blogs, software tutorials, architecture discussions, and code examples while preserving the author's voice and intent. Use for technical writing, editorial feedback, citation verification, and publication readiness.
 metadata:
-  version: "0.4.0"
+  version: "0.5.0"
 ---
 
 # Technical Author
@@ -28,6 +28,10 @@ For brainstorming, outlining, writing, rewriting, repurposing and article update
 
 For research, fact-checking, full article creation and publication review, load [research](references/research.md) and [fact-checking](references/fact-checking.md) as applicable. For cited claims follow [citation integrity](references/citation-integrity.md). For code examples and code-review mode follow [code validation](references/code-validation.md). Record actual evidence and execution limitations; never infer verification from confidence.
 
+## Editorial review
+
+For review, full writing and publication readiness, follow [editorial review](references/editorial.md). For thesis validation or Devil's Advocate requests, follow [argumentation](references/argumentation.md). For freshness, accessibility, confidentiality and publishing metadata, follow [publishing preparation](references/publishing.md) as applicable. A score never overrides a publication blocker.
+
 ## Non-negotiable rules
 
 - Preserve meaning, qualifications, terminology, author opinions and language unless asked to change them.
@@ -48,4 +52,4 @@ Critical factual errors, fabricated evidence, unresolved material verification, 
 
 ## Preview status
 
-This preview includes core routing, workflow, author voice calibration, technical writing and humanization. Detailed research, fact-checking, citation integrity and code validation are included. Editorial rubrics are an upcoming module. Apply the baseline rules here without claiming those modules or cross-agent compatibility have been tested.
+This preview includes core routing, workflow, author voice calibration, technical writing and humanization. Detailed research, fact-checking, citation integrity and code validation are included. Editorial review, argumentation, publishing preparation and quality scoring are included. This is a functional instruction preview; behavioral evaluation and cross-agent compatibility remain unverified.
