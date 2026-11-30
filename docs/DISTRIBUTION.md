@@ -1,15 +1,19 @@
-# Distribution readiness — release on hold
+# Distribution — published GitHub beta
 
-Specification review: **2026-11-30**. This prepares reviewable local source and
-preview archives. It does not authorize distribution, create a release, register
-a marketplace, install a plugin, or submit to a directory. The
-[release gate](RELEASE-GATE.md) remains in force.
+Specification review: **2026-11-30**; Claude installation commands reviewed
+**2026-12-01**. The maintainer approved the limited
+[0.7.2 GitHub beta pre-release](https://github.com/atheodosiou/technical-author-skill/releases/tag/v0.7.2),
+now published with both ZIPs and checksums. No plugin was installed or directory
+submission performed by this workflow. The [release controls](RELEASE-GATE.md)
+retain separate approval for further publication actions.
 
 ## One canonical skill
 
 `skills/technical-author/` remains the only source of writing instructions,
 references and templates. Distribution work leaves that entire tree unchanged.
-The preview version remains **0.7.2**; there is no version bump or tag.
+The version remains **0.7.2**; published tag `v0.7.2` points to commit
+`716dee40f018d6000078179299fa9b009beab3a6`. No canonical instructions were changed
+for distribution.
 
 | File | Purpose |
 |---|---|
@@ -55,6 +59,11 @@ archive. Tooling, tests, evaluation records, documentation and unrelated files
 are excluded from both archives. An allowlist cannot detect private information
 placed inside an allowed file; inspect actual contents before sharing.
 
+The published assets use the names `technical-author-0.7.2-beta-skill.zip` and
+`technical-author-0.7.2-beta-plugin.zip`. They are the approved copies of these
+preview builds. GitHub asset digests match the local approved files, including
+`SHA256SUMS`; see [downloads and exact checksums](INSTALLATION.md#download-and-verify).
+
 `tools/distribution.py validate` checks the deliberately narrow repository
 profile: expected fields and types, matching metadata and skill version, MIT
 heading, local skill structure/links, complete allowlisted files, and exactly one
@@ -71,7 +80,7 @@ For host discovery and behavioral checks, use [installation](INSTALLATION.md),
 
 | Channel | Prepared here | Still required before public distribution |
 |---|---|---|
-| GitHub | Source, MIT, local ZIPs and printed checksums | Archive review, approved version/artifacts, release notes and explicit release approval; no tag or Release is created here. |
+| GitHub | 0.7.2 beta published with two ZIPs, MIT, checksums and scoped notes; asset digests verified | Separate approval for later releases or stable claims. |
 | Claude Code custom marketplace | Local manifest and root-relative catalog | Installed CLI validation and isolated install/discovery/behavior tests; authorization before remote marketplace promotion. |
 | Codex standalone / portable plugin | Canonical folder and portable manifest | Recorded host/version-specific discovery and behavior evidence; no install performed. |
 | Cursor | Canonical skill retained | Current client format and runtime verification; no Cursor adapter, submission or compatibility claim. |
@@ -117,10 +126,10 @@ Recheck them before changing formats or requesting publication.
 | [Cursor official plugin repository](https://github.com/cursor/plugins/blob/main/README.md) | Cursor's repository uses `.cursor-plugin/plugin.json`. The [plugin reference](https://cursor.com/docs/reference/plugins) redirected to an inaccessible documentation destination during this review; no new adapter is inferred from that failure. |
 | [skills.sh documentation](https://skills.sh/docs) and [FAQ](https://skills.sh/docs/faq) | GitHub-based CLI installation and telemetry-driven directory ranking; CLI not executed. |
 
-## Maintainer review
+## Review for subsequent distribution changes
 
 - [ ] Review metadata, MIT notice and contribution guidance.
 - [ ] Confirm the canonical skill tree is unchanged in the PR diff.
 - [ ] Review CI and inspect both archives and their digests.
 - [ ] Preserve formal UAT and cross-agent evidence gaps and the limitations in the [completed pilot](PILOT-RESULTS.md); do not reopen the pilot.
-- [ ] Keep release hold; any later publication requires separate explicit approval.
+- [ ] Keep approval scoped: the published GitHub beta is approved; further publication requires separate explicit authorization.

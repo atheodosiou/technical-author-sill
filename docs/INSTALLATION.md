@@ -1,8 +1,45 @@
-# Local preview installation (not released)
+# Install Technical Author 0.7.2 beta
 
-No marketplace installation, remote publication or release is required. Use a reviewed checkout of the preview branch or main after merge. The repository itself is public; do not commit personal material. Preliminary Claude Code installation and manual runtime reviews have been reported by the maintainer; exact installed commit, discovery logs and session isolation evidence remain incomplete. Other host runtime tests are pending. See [validation status](VALIDATION-STATUS.md).
+The [GitHub beta pre-release](https://github.com/atheodosiou/technical-author-skill/releases/tag/v0.7.2) is published. Choose a standalone skill or a plugin package below. Python is optional developer tooling, not required to read/install the skill instructions. Preliminary Claude Code use and the completed pilot have been reported; formal UAT and cross-agent runtime validation remain incomplete. See [validation status](VALIDATION-STATUS.md).
 
-## Build and inspect
+## Download and verify
+
+| Asset | Use |
+|---|---|
+| [Standalone ZIP](https://github.com/atheodosiou/technical-author-skill/releases/download/v0.7.2/technical-author-0.7.2-beta-skill.zip) | Extract `technical-author/` and copy the whole folder into a supported skill location. |
+| [Portable/Claude plugin ZIP](https://github.com/atheodosiou/technical-author-skill/releases/download/v0.7.2/technical-author-0.7.2-beta-plugin.zip) | Extract `technical-author/`; this is the plugin root, containing `plugin.json` and `skills/`. |
+| [SHA256SUMS](https://github.com/atheodosiou/technical-author-skill/releases/download/v0.7.2/SHA256SUMS) | Checksums for both ZIPs. |
+
+The standalone package has `SKILL.md` directly inside `technical-author/`; the
+plugin package has it at `technical-author/skills/technical-author/SKILL.md`.
+Choose one installation method to avoid duplicate discovery. Both archives include
+the MIT notice and the same canonical skill bytes.
+
+Download both ZIPs and `SHA256SUMS` into one directory if using the complete-file
+commands below. If downloading only one ZIP, compare that file's SHA-256 with its
+line in `SHA256SUMS`; a missing second ZIP is not a checksum match.
+
+```text
+94c66a40472ea10055c12d2afa1c35390c3d69fdc0ea908fa5a30ceba34ae52d  technical-author-0.7.2-beta-skill.zip
+f15912e2008d0349f8b2d980027b3cbbf44b18bbb3398579d065e53af558a748  technical-author-0.7.2-beta-plugin.zip
+```
+
+On Linux, run `sha256sum -c SHA256SUMS`; on macOS, use
+`shasum -a 256 -c SHA256SUMS`. In PowerShell, from the download directory:
+
+```powershell
+Get-Content ./SHA256SUMS | ForEach-Object {
+    $expected, $file = $_ -split '\s+', 2
+    $actual = (Get-FileHash -LiteralPath $file -Algorithm SHA256).Hash
+    if ($actual -ine $expected) { throw "Checksum mismatch: $file" }
+    Write-Host "Verified: $file"
+}
+```
+
+Inspect the extracted contents before use. Keep private author material outside
+the public repository and downloaded skill; review the host's data-handling settings.
+
+## Optional source build
 From repository root, with Python 3.10+:
 ```sh
 python tools/validation.py all
@@ -13,7 +50,7 @@ python -m zipfile -l dist/technical-author-preview.zip
 ```
 The ZIP contains a single technical-author directory including LICENSE. Extract locally; inspect all contents before use. The packager refuses existing output files; pass `--output` with a fresh path for repeat builds. It does not upload anything. An allowlist excludes unrelated files but cannot detect private data accidentally placed inside allowed files. For the separate portable/Claude plugin preview archive and current specification review, see [distribution readiness](DISTRIBUTION.md).
 
-## Local installation paths
+## Standalone installation paths
 Copy the complete canonical skills/technical-author directory plus the repository LICENSE (or its extracted ZIP equivalent, which includes LICENSE) into an empty destination in a disposable test project:
 | Agent | Project-local destination | User-local destination |
 |---|---|---|
@@ -23,7 +60,7 @@ Copy the complete canonical skills/technical-author directory plus the repositor
 
 On Windows, ~ means the user home directory. PowerShell example, from repository root with a disposable test directory already created:
 ```powershell
-$dest = Join-Path $HOME ".claude/skills/technical-author"
+$dest = Join-Path "C:\path\to\test-project" ".claude/skills/technical-author"
 if (Test-Path $dest) { throw "Destination already exists" }
 New-Item -ItemType Directory -Force (Split-Path $dest) | Out-Null
 Copy-Item -Recurse ./skills/technical-author $dest
@@ -31,11 +68,44 @@ Copy-Item ./LICENSE (Join-Path $dest "LICENSE")
 ```
 Change the destination for Codex or Cursor. Prefer project-local scope for initial tests. Do not copy the repository root or personal profile into a skill directory. Restart the agent or open a fresh session to check discovery.
 
-Claude Code can also load a reviewed repository or extracted plugin preview with `claude --plugin-dir <plugin-root>`; confirm the flag in your installed CLI. Optional manifest-only checks are `claude plugin validate <plugin-root>` and `claude plugin validate <repo-root>/.claude-plugin/marketplace.json`. These host checks were not run as part of distribution preparation. Avoid loading the standalone skill and plugin simultaneously. No dedicated Codex/Cursor plugin manifest is required for standalone folder installation.
+## Claude Code plugin options
 
-The local catalog has not been registered or installed. Any later marketplace smoke test must use a disposable host environment and record the exact commit and host version. Remote marketplace installation and directory submission remain under the [release hold](RELEASE-GATE.md); no registry command is needed to run the offline checks above.
+After extracting the plugin ZIP, launch Claude Code with the extracted root:
 
-## Smoke test
+```sh
+claude --plugin-dir /absolute/path/to/technical-author
+```
+
+Confirm the flag in your installed CLI. Do not copy the plugin root into a
+standalone skill directory. No dedicated Codex/Cursor plugin manifest is required
+for standalone folder installation; portable plugin support does not establish a
+successful installation in any specific client.
+
+The repository also contains a custom Claude catalog. For users choosing that
+route, the documented session commands can pin it to the published source tag:
+
+```text
+/plugin marketplace add atheodosiou/technical-author-skill#v0.7.2
+/plugin install technical-author@technical-author-marketplace
+```
+
+Review the plugin details and choose your intended install scope in Claude's
+panel. The catalog is hosted in this repository; it is not an Anthropic official
+directory listing. Pinning the tag keeps this source version; omitting the tag
+would follow the repository's default branch instead.
+
+These commands follow the [official installation guide](https://code.claude.com/docs/en/plugins/install)
+and [marketplace hosting guide](https://code.claude.com/docs/en/plugins/host-marketplace),
+reviewed 2026-12-01. They were not executed as part of distribution preparation;
+no new installation or runtime compatibility result is claimed. Avoid loading the
+standalone skill and plugin simultaneously.
+
+No catalog was registered on the maintainer's machine by this workflow. Optional
+manifest-only host checks are `claude plugin validate <plugin-root>` and
+`claude plugin validate <repo-root>`; they were not run here. Further release or
+directory-submission actions remain subject to the [release controls](RELEASE-GATE.md).
+
+## Optional user smoke test
 1. Confirm the agent discovers technical-author and loads its SKILL.md.
 2. Ask it to use technical-author to humanize: "This pattern may reduce allocations in some workloads."
 3. Check that it preserves uncertainty and scope, and does not launch a full audit.

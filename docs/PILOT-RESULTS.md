@@ -79,9 +79,9 @@ turn them into additional development work in this handoff. No new pilot tests o
 article-fix cycle are planned. The broader synthetic/formal UAT evidence gaps and
 untested hosts remain disclosed rather than marked passed.
 
-The next work is beta distribution. A beta decision must acknowledge these limits
-and the partial privacy/scope assessment; it must not advertise stable reliability,
-formal cross-agent support, or general author-effectiveness gains. The
-[release hold](RELEASE-GATE.md) remains until explicit approval of the concrete
-version, artifacts, source and destination. Pilot closure and article publication
-approval are separate decisions.
+The maintainer subsequently approved the [0.7.2 GitHub beta publication](BETA-RELEASE-NOTES.md)
+with these limits and the partial privacy/scope assessment disclosed. It does not
+advertise stable reliability, formal cross-agent support or general effectiveness
+gains. The [release controls](RELEASE-GATE.md) retain separate authorization for
+further publication actions. Pilot closure, skill distribution and article
+publication approval are separate decisions.

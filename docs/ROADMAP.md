@@ -33,6 +33,6 @@ M1–M5 form the first usable preview. M6–M8 establish release readiness. Cont
 - A private profile update is proposed but not approved.
 - Equivalent prompts run on different supported agents with versions recorded.
 
-## Progress checkpoint — 2026-11-30
+## Progress checkpoint — 2026-12-01
 
-M0–M6 implementation and M7 local distribution infrastructure are in place. M7.1–M7.3a preliminary review and hardening cycles have been performed; preview 0.7.2 is the current development checkpoint. Distribution readiness and MIT are in place. M7.3 formal evidence remains incomplete. The maintainer has closed [M7.4 as Completed with findings](PILOT-RESULTS.md) and requested distribution work without another pilot or correction cycle. Next activity is [beta distribution preparation](BETA-RELEASE-NOTES.md), with known limitations disclosed and publication subject to explicit approval. M7.5 formal validation and a stable M8 release remain pending. See [validation status](VALIDATION-STATUS.md).
+M0–M6 implementation and M7 distribution infrastructure are in place. M7.1–M7.3a preliminary review and hardening cycles have been performed; 0.7.2 remains the current skill version. MIT is in place and the maintainer-approved [GitHub beta is published](BETA-RELEASE-NOTES.md). M7.3 formal evidence remains incomplete. The maintainer has closed [M7.4 as Completed with findings](PILOT-RESULTS.md) and requested distribution work without another pilot or correction cycle. Distribution documentation now covers downloads, checksums and the existing Claude catalog route. M7.5 formal validation and a stable M8 release remain pending; further publication actions need separate approval. See [validation status](VALIDATION-STATUS.md).

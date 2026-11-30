@@ -10,12 +10,12 @@
 
 An agent-agnostic skill for software engineers, technical leads, architects, developer advocates and other technical authors who want to produce useful, evidence-based engineering content without losing their personal writing style.
 
-![Development preview](https://img.shields.io/badge/status-development%20preview-orange)
+![Beta 0.7.2](https://img.shields.io/badge/status-beta%200.7.2-orange)
 ![Agent Skills](https://img.shields.io/badge/format-Agent%20Skills-blue)
 ![Python 3.10+ optional](https://img.shields.io/badge/Python-3.10%2B%20(optional)-blue)
 [![Validation](https://github.com/atheodosiou/technical-author-skill/actions/workflows/validate.yml/badge.svg)](https://github.com/atheodosiou/technical-author-skill/actions/workflows/validate.yml)
 
-> **Development preview (0.7.2).** The [Real Author Pilot is completed with findings](docs/PILOT-RESULTS.md), including qualitative author preference and reported code execution. General author-effectiveness gains, formal UAT acceptance and cross-agent compatibility are not established. No stable release or marketplace distribution is available. Beta distribution is being prepared; see the [release gate](docs/RELEASE-GATE.md).
+> **Beta 0.7.2 is available:** [download the GitHub pre-release](https://github.com/atheodosiou/technical-author-skill/releases/tag/v0.7.2). The [Real Author Pilot is completed with findings](docs/PILOT-RESULTS.md), including qualitative author preference and reported code execution. General author-effectiveness gains, formal UAT acceptance and cross-agent compatibility are not established. This is an early beta; no stable release or official directory acceptance is claimed. See the [release controls](docs/RELEASE-GATE.md).
 
 ## Contents
 
@@ -60,14 +60,16 @@ These are instruction-driven capabilities, not independently guaranteed results.
 
 ## Quick start
 
-Clone the existing repository into a local development directory:
+Download the [standalone skill ZIP](https://github.com/atheodosiou/technical-author-skill/releases/download/v0.7.2/technical-author-0.7.2-beta-skill.zip) and [SHA256SUMS](https://github.com/atheodosiou/technical-author-skill/releases/download/v0.7.2/SHA256SUMS) from the beta release. Follow the [checksum and installation guide](docs/INSTALLATION.md), then copy the extracted `technical-author/` folder, including its MIT license, into your agent's skill directory.
+
+For source development instead, clone the repository at the released tag:
 
 ```bash
-git clone https://github.com/atheodosiou/technical-author-skill.git
+git clone --branch v0.7.2 https://github.com/atheodosiou/technical-author-skill.git
 cd technical-author-skill
 ```
 
-Install the complete `skills/technical-author/` directory in an appropriate agent skill directory (see below). Start a fresh session and try:
+For a source checkout, copy the complete `skills/technical-author/` directory plus the repository `LICENSE` into an appropriate agent skill directory (see below). Start a fresh session and try:
 
 ```text
 Use the technical-author skill in humanize mode.
@@ -83,13 +85,13 @@ Expected behavior: a concise edit, if needed, that retains the conditional claim
 ### Requirements
 
 - An agent that supports the Agent Skills format or can read the complete skill instructions and relative references.
-- Git or an existing local copy of this repository.
+- A downloaded beta ZIP, or Git for a source checkout/custom Git-hosted catalog.
 - Python 3.10+ only for optional validation, packaging and evaluation tools.
 - Research and execution capabilities if you want external fact-checking or executed code validation.
 
 ### Standalone skill
 
-Copy the entire canonical `skills/technical-author/` directory, not just `SKILL.md`, into an empty destination:
+Copy the extracted standalone `technical-author/` folder into an empty destination. For a source checkout, use the entire canonical `skills/technical-author/` directory plus `LICENSE`, not just `SKILL.md`:
 
 | Target agent | Project-local path | User-local path | Runtime status |
 |---|---|---|---|
@@ -109,7 +111,8 @@ if [ -e "$target" ] || [ -L "$target" ]; then
   echo "Destination already exists; inspect it first."
 else
   mkdir -p "$(dirname "$target")" &&
-    cp -R skills/technical-author "$target"
+    cp -R skills/technical-author "$target" &&
+    cp LICENSE "$target/LICENSE"
 fi
 ```
 
@@ -120,9 +123,12 @@ $dest = Join-Path "C:\path\to\test-project" ".claude\skills\technical-author"
 if (Test-Path $dest) { throw "Destination already exists" }
 New-Item -ItemType Directory -Force (Split-Path $dest) | Out-Null
 Copy-Item -Recurse ./skills/technical-author $dest
+Copy-Item ./LICENSE (Join-Path $dest "LICENSE")
 ```
 
 For Codex or Cursor, substitute the corresponding destination. Open a new agent session in the test project and check that the skill is discovered. Explicitly request `technical-author` in your prompt; use the host's skill invocation UI or command if available.
+
+For the [portable/Claude plugin ZIP](https://github.com/atheodosiou/technical-author-skill/releases/download/v0.7.2/technical-author-0.7.2-beta-plugin.zip) and the existing Claude custom catalog, see the [plugin installation options](docs/INSTALLATION.md#claude-code-plugin-options). These are documented installation paths, not a new runtime-validation claim or official directory listing.
 
 ### Local ZIP package (optional)
 
@@ -404,4 +410,4 @@ See [requirements](docs/REQUIREMENTS.md), [architecture](docs/ARCHITECTURE.md), 
 
 Reproducible issues and suggestions are welcome through GitHub issues. Include the skill commit, agent/model version, a minimal synthetic prompt, expected behavior and actual behavior. Do not include private drafts, credentials or sensitive profiles.
 
-Licensed under [MIT](LICENSE). See [contribution guidance](CONTRIBUTING.md) for focused changes and synthetic bug reports. The project's [release hold](docs/RELEASE-GATE.md) remains active; adding a license does not authorize a maintainer release or marketplace submission.
+Licensed under [MIT](LICENSE). See [contribution guidance](CONTRIBUTING.md) for focused changes and synthetic bug reports. The [release controls](docs/RELEASE-GATE.md) record approval for the published GitHub beta; further releases and directory submissions require separate authorization.
