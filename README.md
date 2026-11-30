@@ -7,6 +7,21 @@ outline, write, humanize and review engineering content while preserving the
 author's voice, intent and factual qualifications. It is an instruction-based
 workflow for Claude, released as an early beta under the MIT license.
 
+## Author profiles: explicit user control
+
+The calibration workflow can analyze only writing samples explicitly supplied or
+authorized by the user. It can propose a writing-style profile; saving it requires
+user approval of both the content and the private destination. A saved profile can
+be reused within the user-authorized scope for future writing. This package has
+no publisher backend and configures no background collection from Claude memory,
+conversation history or unrelated files. These controls are instructions, not a
+guarantee of host enforcement.
+
+For directory review: this user-requested profile workflow is disclosed explicitly
+so reviewers can assess it against the directory's user-profile provisions. We do
+not claim that technical validation establishes policy eligibility. The canonical
+skill is unchanged from the published beta.
+
 ## What you can do
 
 - Plan and draft tutorials, architecture explanations, comparisons and opinion pieces.
@@ -52,6 +67,13 @@ cross-agent compatibility are not established. Treat generated claims, citations
 code and editorial judgments as material for author review, not guarantees.
 
 See the [published beta and full limitations](https://github.com/atheodosiou/technical-author-skill/releases/tag/v0.7.2).
+
+## Privacy and intended audience
+
+Read the [privacy notice](PRIVACY.md) for user-controlled samples and saved files,
+external research requests, platform processing and support. This Claude Directory
+listing is intended for users aged 18 and over; each host's account requirements
+continue to apply.
 
 ## Source, support and license
 
