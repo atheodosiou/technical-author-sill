@@ -65,7 +65,15 @@ These are instruction-driven capabilities, not independently guaranteed results.
 
 The quickest path is the [install section of the website](https://atheodosiou.github.io/technical-author-skill/#install), which links the downloads, checksums and per-agent paths below.
 
-Download the [standalone skill ZIP](https://github.com/atheodosiou/technical-author-skill/releases/download/v0.7.2/technical-author-0.7.2-beta-skill.zip) and [SHA256SUMS](https://github.com/atheodosiou/technical-author-skill/releases/download/v0.7.2/SHA256SUMS) from the beta release. Follow the [checksum and installation guide](docs/INSTALLATION.md), then copy the extracted `technical-author/` folder, including its MIT license, into your agent's skill directory.
+The skill is also listed on [skills.sh](https://www.skills.sh/atheodosiou/technical-author-skill/technical-author). Install it with the [skills CLI](https://skills.sh/docs):
+
+```bash
+npx skills add https://github.com/atheodosiou/technical-author-skill --skill technical-author
+```
+
+See [Install with skills.sh](#install-with-skillssh) for what this installs and its limits.
+
+Alternatively, download the [standalone skill ZIP](https://github.com/atheodosiou/technical-author-skill/releases/download/v0.7.2/technical-author-0.7.2-beta-skill.zip) and [SHA256SUMS](https://github.com/atheodosiou/technical-author-skill/releases/download/v0.7.2/SHA256SUMS) from the beta release. Follow the [checksum and installation guide](docs/INSTALLATION.md), then copy the extracted `technical-author/` folder, including its MIT license, into your agent's skill directory.
 
 For source development instead, clone the repository at the released tag:
 
@@ -93,6 +101,19 @@ Expected behavior: a concise edit, if needed, that retains the conditional claim
 - A downloaded beta ZIP, or Git for a source checkout/custom Git-hosted catalog.
 - Python 3.10+ only for optional validation, packaging and evaluation tools.
 - Research and execution capabilities if you want external fact-checking or executed code validation.
+
+### Install with skills.sh
+
+Technical Author is listed on [skills.sh](https://www.skills.sh/atheodosiou/technical-author-skill/technical-author), the open directory for Agent Skills. The listing gives this command (requires Node.js for `npx`):
+
+```bash
+npx skills add https://github.com/atheodosiou/technical-author-skill --skill technical-author
+```
+
+- The CLI fetches the skill from this GitHub repository, not from the v0.7.2 release ZIP, so it is not pinned to the release tag or covered by `SHA256SUMS`. Use the standalone ZIP below if you need the exact checksummed release.
+- skills.sh is a third-party directory. Its [documentation](https://skills.sh/docs) describes installation telemetry used for rankings. A skills.sh listing is not an official Anthropic, OpenAI or Cursor directory listing.
+- Installing through skills.sh does not add a runtime-compatibility result; the per-agent status in the table below still applies.
+- Do not also install the standalone copy or the plugin in the same scope, to avoid duplicate discovery.
 
 ### Standalone skill
 

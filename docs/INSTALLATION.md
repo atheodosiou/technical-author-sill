@@ -1,6 +1,23 @@
 # Install Technical Author 0.7.2 beta
 
-The [GitHub beta pre-release](https://github.com/atheodosiou/technical-author-skill/releases/tag/v0.7.2) is published. Choose a standalone skill or a plugin package below. Python is optional developer tooling, not required to read/install the skill instructions. Preliminary Claude Code use and the completed pilot have been reported; formal UAT and cross-agent runtime validation remain incomplete. See [validation status](VALIDATION-STATUS.md).
+The [GitHub beta pre-release](https://github.com/atheodosiou/technical-author-skill/releases/tag/v0.7.2) is published. Choose skills.sh, a standalone skill or a plugin package below. Python is optional developer tooling, not required to read/install the skill instructions. Preliminary Claude Code use and the completed pilot have been reported; formal UAT and cross-agent runtime validation remain incomplete. See [validation status](VALIDATION-STATUS.md).
+
+## Install with skills.sh
+
+The skill is listed on [skills.sh](https://www.skills.sh/atheodosiou/technical-author-skill/technical-author) (listing checked 2026-12-01). The listing gives this command, which needs Node.js for `npx`:
+
+```sh
+npx skills add https://github.com/atheodosiou/technical-author-skill --skill technical-author
+```
+
+The CLI fetches the skill from this GitHub repository rather than the release
+assets, so it is not pinned to `v0.7.2` and not covered by `SHA256SUMS`. For the
+exact checksummed release, use the ZIPs below. skills.sh is a third-party
+directory whose [documentation](https://skills.sh/docs) describes installation
+telemetry for rankings; it is not an official Anthropic, OpenAI or
+Cursor directory listing. This documents the published install path; it does not
+add a new runtime-compatibility result. Choose one installation method per scope
+to avoid duplicate discovery.
 
 ## Download and verify
 

@@ -1,11 +1,23 @@
 ---
 title: Installation
-description: Download and verify the 0.7.2 beta, then install it as a standalone skill or a Claude Code plugin.
+description: Install the 0.7.2 beta with skills.sh, as a checksummed standalone skill, or as a Claude Code plugin.
 order: 2
 section: Start
 ---
 
-Choose **one** method: a standalone skill or a plugin package. Loading both at the same time causes duplicate discovery. Python is optional developer tooling and is not required to install or read the skill.
+Choose **one** method: skills.sh, a standalone skill or a plugin package. Loading both at the same time causes duplicate discovery. Python is optional developer tooling and is not required to install or read the skill.
+
+## Install with skills.sh
+
+The skill is listed on [skills.sh](https://www.skills.sh/atheodosiou/technical-author-skill/technical-author). The listing gives this command, which needs Node.js for `npx`:
+
+```bash
+npx skills add https://github.com/atheodosiou/technical-author-skill --skill technical-author
+```
+
+- The CLI fetches the skill from the GitHub repository, not from the v0.7.2 release ZIP, so it is **not** pinned to the release tag or covered by `SHA256SUMS`. Use the standalone ZIP below for the exact checksummed release.
+- skills.sh is a third-party directory. Its [documentation](https://skills.sh/docs) describes installation telemetry used for rankings. It is not an official Anthropic, OpenAI or Cursor directory listing.
+- This is a documented install path, not a new runtime-compatibility result.
 
 ## Requirements
 
