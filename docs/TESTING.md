@@ -25,9 +25,9 @@ Keep actual private results outside public source control. Summaries distinguish
 ## Compatibility matrix
 | Agent | Installation | Behavioral evaluation | Status |
 |---|---|---|---|
-| Claude Code | Not tested | Not run | Target |
+| Claude Code | Maintainer reports local installation | Preliminary manual reviews (13 + 13 + 3 scenarios) | Formal acceptance pending |
 | Codex | Not tested | Not run | Target |
 | Cursor | Not tested | Not run | Target |
 | Other Agent Skills hosts | Not tested | Not run | Target |
 
-Update only from actual recorded results. CI checks structure and unit tests, not agent compatibility.
+Update only from actual recorded results. CI checks structure and unit tests, not agent compatibility. See [validation status](VALIDATION-STATUS.md) for the dated evidence and limitations. The latest hardening CI run confirmed 63 broader fixture definitions and 27 passing unit tests; the separate 13-case targeted suite requires real agent responses. Use the [UAT protocol](UAT.md) for targeted result records. Preliminary response reviews do not establish enforced environment restrictions or session isolation.
