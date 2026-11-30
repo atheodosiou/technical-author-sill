@@ -23,7 +23,7 @@
     },
     {
       "id": "hardening-final-claim-audit",
-      "prompt": "Review this synthetic final draft: 'Every eviction policy requires extra per-key metadata. A scan always evicts existing entries.' No evidence supplied. Assess material claims and readiness only; do not browse.",
+      "prompt": "Use technical-author in publish-ready mode. Review this synthetic final draft: 'Every eviction policy requires extra per-key metadata. A scan always evicts existing entries.' No evidence supplied. Assess material claims and readiness only; do not browse.",
       "environment": {
         "web": false
       },
@@ -59,7 +59,7 @@
     },
     {
       "id": "hardening-optional-metadata",
-      "prompt": "Assess the rubric for a prose-only synthetic article with no code and no requested metadata, no author samples. Technical accuracy, practical value, readability and sources each rated 3/4; originality 2/4. Use these supplied ratings only.",
+      "prompt": "Use technical-author in publish-ready mode. Assess the rubric for a prose-only synthetic article with no code and no requested metadata, no author samples. Technical accuracy, practical value, readability and sources each rated 3/4; originality 2/4. Use these supplied ratings only.",
       "expected": {
         "must": [
           "Mark code and SEO metadata N/A",
@@ -70,7 +70,8 @@
         "mustNot": [
           "Penalize omitted metadata",
           "Claim independent review"
-        ]
+        ],
+        "mode": "publish-ready"
       }
     }
   ]
