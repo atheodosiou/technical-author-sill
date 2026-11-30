@@ -25,3 +25,5 @@ For calibration, feedback, and voice-sensitive edits, follow [author voice and i
 For brainstorming, outlines, writing, rewrites, repurposing and article updates, use [technical writing](writing.md) where applicable. For humanization and stylistic edits use [humanization](humanization.md); respect the exact edit boundaries and preserve code unless changes are authorized.
 
 For research, fact-check and freshness checks, use [research](research.md) and [fact-checking](fact-checking.md); for code-review use [code validation](code-validation.md). Citation checks follow [citation integrity](citation-integrity.md). Full writing and publication review apply all relevant verification passes; targeted review does not modify content without authorization.
+
+For review and publication readiness, follow [editorial review](editorial.md). Route explicit Devil's Advocate requests to review with [argumentation](argumentation.md). For freshness updates and publishing preparation use [publishing](publishing.md). Do not treat metadata requests as authorization to publish.
