@@ -1,0 +1,80 @@
+---
+/** The "editor's page" from the social preview, as accessible HTML. */
+---
+<figure class="paper card" aria-labelledby="paper-cap">
+  <figcaption id="paper-cap" class="visually-hidden">
+    Example of an edited draft: a hype word struck out, an unsupported claim flagged
+    against its source, a supported claim marked verified, and a corrected code index.
+  </figcaption>
+
+  <div class="line">
+    <p>
+      This <del>game-changing</del> cache <ins>may</ins> reduce repeated work.
+    </p>
+    <span class="note n-edit" aria-hidden="true">keep the qualifier</span>
+  </div>
+
+  <div class="line">
+    <p>Tool A guarantees constant memory <span class="ref bad">S1</span></p>
+    <p class="note n-bad"><span aria-hidden="true">✗ </span>source doesn't support this</p>
+  </div>
+
+  <div class="line">
+    <p>Tool A accepts JSON input <span class="ref ok">S2</span></p>
+    <p class="note n-ok"><span aria-hidden="true">✓ </span>verified</p>
+  </div>
+
+  <div class="code-line">
+    <code><span class="kw">return</span> items[<del>1</del><ins>0</ins>];</code>
+    <span class="note n-edit" aria-hidden="true">off by one</span>
+  </div>
+</figure>
+
+<style>
+  .paper {
+    position: relative; margin: 0;
+    padding: var(--s6) var(--s5) var(--s6) calc(var(--s5) + 20px);
+    transform: rotate(1.2deg);
+    font-family: var(--font-display); font-size: 1.15rem; line-height: 1.5;
+    max-width: 470px; width: 100%;
+  }
+  /* margin rule */
+  .paper::before {
+    content: ''; position: absolute; top: 0; bottom: 0; left: 22px; width: 1.5px;
+    background: color-mix(in srgb, var(--accent) 45%, transparent);
+  }
+  /* stacked sheet */
+  .paper::after {
+    content: ''; position: absolute; inset: 10px -10px -10px 10px; z-index: -1;
+    background: color-mix(in srgb, var(--surface) 70%, var(--code-bg)); border: 1px solid var(--hair); border-radius: var(--radius);
+  }
+  .line { margin-bottom: var(--s5); }
+  .line p { margin: 0; }
+  del { text-decoration-color: var(--accent); text-decoration-thickness: 2px; color: var(--muted); }
+  ins { text-decoration: none; color: var(--accent); font-weight: 600; }
+  .ref {
+    display: inline-block; font: 600 0.78rem/1 var(--font-mono); padding: 4px 6px; border-radius: 3px;
+    border: 1.5px solid currentColor; vertical-align: 2px;
+  }
+  .ref.bad { color: var(--accent); }
+  .ref.ok { color: var(--ok); }
+  .note { margin: 2px 0 0; }
+  .n-bad, .n-edit { color: var(--accent); }
+  .n-ok { color: var(--ok); }
+  .n-edit { display: block; transform: rotate(-2deg); font-size: 1.1rem; }
+  .code-line {
+    background: var(--code-bg); border-radius: var(--radius); padding: var(--s3) var(--s4);
+  }
+  .code-line code { background: none; padding: 0; font-size: 1rem; }
+  .kw { color: #7c3aed; }
+  :global(:root[data-theme='dark']) .kw { color: #c4a7ff; }
+  @media (prefers-color-scheme: dark) { :global(:root:not([data-theme='light'])) .kw { color: #c4a7ff; } }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .note { animation: write-in 600ms var(--ease) both; }
+    .line:nth-child(3) .note { animation-delay: 250ms; }
+    .line:nth-child(4) .note { animation-delay: 450ms; }
+    .code-line .note { animation-delay: 650ms; }
+    @keyframes write-in { from { opacity: 0; transform: translateX(-6px); } to { opacity: 1; } }
+  }
+</style>

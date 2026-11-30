@@ -1,0 +1,156 @@
+---
+import { getCollection, render, type CollectionEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { REPO, TAG, url } from '../../data/site';
+
+export async function getStaticPaths() {
+  const docs = await getCollection('docs');
+  return docs.map((entry) => ({
+    params: { slug: entry.id === 'index' ? undefined : entry.id },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props as { entry: CollectionEntry<'docs'> };
+const { Content, headings } = await render(entry);
+
+const all = (await getCollection('docs')).sort((a, b) => a.data.order - b.data.order);
+const sections = ['Start', 'Use', 'Quality', 'Project'] as const;
+const hrefOf = (e: CollectionEntry<'docs'>) => url(e.id === 'index' ? 'docs/' : `docs/${e.id}/`);
+const idx = all.findIndex((e) => e.id === entry.id);
+const prev = all[idx - 1];
+const next = all[idx + 1];
+const toc = headings.filter((h) => h.depth === 2 || h.depth === 3);
+const editUrl = `${REPO}/edit/main/site/src/content/docs/${entry.id}.md`;
+---
+<Base title={`${entry.data.title} · Technical Author docs`} description={entry.data.description} current="docs">
+  <div class="container docs">
+    <aside class="docs-side" aria-label="Documentation">
+      <details class="side-details" open>
+        <summary>Documentation menu</summary>
+        <nav aria-label="Documentation pages">
+          {sections.map((s) => (
+            <div class="side-group">
+              <p class="side-h">{s}</p>
+              <ul>
+                {all.filter((e) => e.data.section === s).map((e) => (
+                  <li>
+                    <a href={hrefOf(e)} aria-current={e.id === entry.id ? 'page' : undefined}>{e.data.title}</a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </nav>
+      </details>
+    </aside>
+
+    <article class="docs-main">
+      <header class="docs-head">
+        <p class="eyebrow">{entry.data.section}</p>
+        <h1>{entry.data.title}</h1>
+        <p class="docs-desc">{entry.data.description}</p>
+      </header>
+      <div class="prose">
+        <Content />
+      </div>
+
+      <nav class="pager" aria-label="Previous and next page">
+        {prev ? (
+          <a class="pager-link" href={hrefOf(prev)} rel="prev"><span>Previous</span><strong>{prev.data.title}</strong></a>
+        ) : <span />}
+        {next && (
+          <a class="pager-link next" href={hrefOf(next)} rel="next"><span>Next</span><strong>{next.data.title}</strong></a>
+        )}
+      </nav>
+      <p class="edit"><a href={editUrl} rel="noopener">Edit this page on GitHub</a> · Content describes release {TAG}.</p>
+    </article>
+
+    {toc.length > 1 && (
+      <aside class="docs-toc" aria-labelledby="toc-h">
+        <p class="side-h" id="toc-h">On this page</p>
+        <ul>
+          {toc.map((h) => (
+            <li class={`d${h.depth}`}><a href={`#${h.slug}`}>{h.text}</a></li>
+          ))}
+        </ul>
+      </aside>
+    )}
+  </div>
+</Base>
+
+<script>
+  // Close the docs menu by default on small screens; keep it open on desktop.
+  const d = document.querySelector<HTMLDetailsElement>('.side-details');
+  const mq = matchMedia('(min-width: 900px)');
+  const sync = () => { if (d) d.open = mq.matches; };
+  sync();
+  mq.addEventListener('change', sync);
+</script>
+
+<style>
+  .docs { display: grid; gap: var(--s6); padding-top: var(--s6); }
+  @media (min-width: 900px) { .docs { grid-template-columns: 230px minmax(0, 1fr); gap: var(--s7); } }
+  @media (min-width: 1200px) { .docs { grid-template-columns: 230px minmax(0, 1fr) 200px; } }
+
+  .docs-side, .docs-toc { font-size: 0.93rem; }
+  @media (min-width: 900px) {
+    .docs-side, .docs-toc { position: sticky; top: calc(var(--header-h) + var(--s5)); align-self: start; max-height: calc(100dvh - var(--header-h) - var(--s7)); overflow-y: auto; }
+  }
+  .side-details summary {
+    display: flex; align-items: center; min-height: 48px; padding: 0 var(--s4); cursor: pointer;
+    border: 1px solid var(--hair); border-radius: var(--radius); background: var(--surface); font-weight: 600;
+    justify-content: space-between; list-style: none;
+  }
+  .side-details summary::-webkit-details-marker { display: none; }
+  .side-details summary::after { content: '▾'; color: var(--accent); transition: transform 200ms var(--ease); }
+  .side-details[open] summary::after { transform: rotate(180deg); }
+  @media (min-width: 900px) { .side-details summary { display: none; } }
+  .side-details[open] nav { padding-top: var(--s3); }
+  .side-group { margin-bottom: var(--s4); }
+  .side-h { font: 600 0.75rem/1 var(--font-mono); text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); margin: var(--s3) 0 var(--s2); }
+  .docs-side ul, .docs-toc ul { list-style: none; margin: 0; padding: 0; }
+  .docs-side a {
+    display: flex; align-items: center; min-height: 40px; padding: 0 var(--s3);
+    color: var(--ink); text-decoration: none; border-radius: var(--radius); border-left: 2px solid transparent;
+  }
+  .docs-side a:hover { background: var(--surface); }
+  .docs-side a[aria-current='page'] { color: var(--accent); border-left-color: var(--accent); background: var(--surface); font-weight: 600; }
+
+  .docs-toc { display: none; }
+  @media (min-width: 1200px) { .docs-toc { display: block; } }
+  .docs-toc a { display: block; padding: 5px 0; color: var(--muted); text-decoration: none; line-height: 1.35; }
+  .docs-toc a:hover { color: var(--accent); }
+  .docs-toc .d3 a { padding-left: var(--s3); font-size: 0.88rem; }
+
+  .docs-main { min-width: 0; max-width: 78ch; }
+  .docs-head h1 { font-size: clamp(2.2rem, 3vw + 1rem, 3.2rem); margin-bottom: var(--s3); }
+  .docs-desc { color: var(--muted); font-size: 1.12rem; padding-bottom: var(--s5); border-bottom: 1px solid var(--hair); }
+
+  .prose { font-size: 1.02rem; }
+  .prose :global(h2) { font-size: 1.7rem; margin-top: var(--s7); }
+  .prose :global(h3) { margin-top: var(--s6); }
+  .prose :global(ul), .prose :global(ol) { padding-left: 1.3em; }
+  .prose :global(li) { margin-bottom: var(--s2); }
+  .prose :global(li::marker) { color: var(--accent); }
+  .prose :global(pre) { margin-block: var(--s4); }
+  .prose :global(blockquote) {
+    margin: var(--s5) 0; padding: var(--s3) var(--s5); border-left: 3px solid var(--accent);
+    background: var(--surface); border-radius: 0 var(--radius) var(--radius) 0; color: var(--ink);
+  }
+  .prose :global(blockquote p:last-child) { margin-bottom: 0; }
+  .prose :global(table) { display: block; overflow-x: auto; margin-block: var(--s4); background: var(--surface); border: 1px solid var(--hair); border-radius: var(--radius); }
+  .prose :global(td code), .prose :global(th code) { white-space: nowrap; overflow-wrap: normal; }
+  .prose :global(h2 a), .prose :global(h3 a) { color: inherit; }
+
+  .pager { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s4); margin-top: var(--s8); }
+  .pager-link {
+    display: grid; gap: 2px; padding: var(--s4); min-height: 44px;
+    border: 1px solid var(--hair); border-radius: var(--radius); background: var(--surface); text-decoration: none;
+  }
+  .pager-link:hover { border-color: var(--accent); }
+  .pager-link span { color: var(--muted); font-size: 0.82rem; }
+  .pager-link strong { color: var(--ink); font-family: var(--font-display); }
+  .pager-link.next { text-align: right; grid-column: 2; }
+  .edit { margin-top: var(--s5); color: var(--muted); font-size: 0.88rem; }
+</style>
