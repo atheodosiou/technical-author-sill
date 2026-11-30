@@ -2,6 +2,12 @@
 
 **Your voice. Verified evidence. Better technical writing.**
 
+<p align="center">
+  <img src="docs/assets/technical-author-header.png"
+       alt="Technical Author — Agent-agnostic skill for technical writing, fact-checking, code review and publication readiness"
+       width="1000" />
+</p>
+
 An agent-agnostic skill for software engineers, technical leads, architects, developer advocates and other technical authors who want to produce useful, evidence-based engineering content without losing their personal writing style.
 
 ![Development preview](https://img.shields.io/badge/status-development%20preview-orange)
