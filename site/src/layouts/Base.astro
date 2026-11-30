@@ -1,7 +1,7 @@
 ---
 import '../styles/global.css';
 import Icon from '../components/Icon.astro';
-import { REPO, RELEASE, VERSION, url, repoFile } from '../data/site';
+import { REPO, RELEASE, VERSION, AUTHOR, url, repoFile } from '../data/site';
 
 interface Props { title: string; description: string; current?: 'home' | 'docs' }
 const { title, description, current = 'home' } = Astro.props;
@@ -23,6 +23,8 @@ const nav = [
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    <meta name="author" content={AUTHOR.name} />
+    <link rel="author" href={AUTHOR.url} />
     <link rel="canonical" href={canonical} />
     <link rel="icon" href={url('favicon.svg')} type="image/svg+xml" />
     <meta name="theme-color" content="#f4efe6" media="(prefers-color-scheme: light)" />
@@ -90,6 +92,9 @@ const nav = [
         <div>
           <p class="footer-brand">Technical Author</p>
           <p class="footer-tag">Your voice. Verified evidence. Better technical writing.</p>
+          <p class="footer-credit">
+            Created by <a href={AUTHOR.url} rel="author">{AUTHOR.name}</a>
+          </p>
           <p class="footer-fine">
             Early beta {VERSION}. No stable release, cross-agent certification or official directory listing is claimed.
             MIT licensed.
@@ -242,6 +247,8 @@ const nav = [
   .footer-brand { font: 700 1.3rem/1.2 var(--font-display); margin-bottom: var(--s2); }
   .footer-tag { color: var(--muted); }
   .footer-fine { color: var(--muted); font-size: 0.88rem; max-width: 52ch; }
+  .footer-credit { font-size: 0.95rem; }
+  .footer-credit a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
   .footer-links { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s1) var(--s4); }
   .footer-links a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); }
 </style>

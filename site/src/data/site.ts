@@ -1,6 +1,7 @@
 export const VERSION = '0.7.2';
 export const TAG = `v${VERSION}`;
-export const REPO = 'https://github.com/atheodosiou/technical-author-skill';
+export const AUTHOR = { name: 'Anastasios Theodosiou', url: 'https://anastasios.theodosiou.me' } as const;
+export const REPO ='https://github.com/atheodosiou/technical-author-skill';
 export const RELEASE = `${REPO}/releases/tag/${TAG}`;
 export const DOWNLOAD = `${REPO}/releases/download/${TAG}`;
 export const SKILL_ZIP = `${DOWNLOAD}/technical-author-${VERSION}-beta-skill.zip`;
