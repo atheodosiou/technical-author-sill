@@ -10,6 +10,7 @@
 | M5 Editorial | Counterarguments, scoring, confidentiality, accessibility, gate | Critical defects always block readiness |
 | M6 Evaluation | Regression fixtures, optional deterministic scripts, CI | Reproducible checks and documented model/agent results |
 | M7 Distribution | Packaging, adapters and installation guides | Verified install and smoke tests per claimed agent; no personal data in packages |
+| M7.1 User acceptance testing | Targeted synthetic suite and private author pilot | Recorded real-agent results; all targeted cases pass; issues resolved and retested |
 | M8 Stable release | README, examples, license, changelog, contributions and security docs | Reviewed tagged v1.0.0 release with known limitations |
 
 ## Initial priorities
