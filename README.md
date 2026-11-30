@@ -7,9 +7,9 @@ An agent-agnostic skill for software engineers, technical leads, architects, dev
 ![Development preview](https://img.shields.io/badge/status-development%20preview-orange)
 ![Agent Skills](https://img.shields.io/badge/format-Agent%20Skills-blue)
 ![Python 3.10+ optional](https://img.shields.io/badge/Python-3.10%2B%20(optional)-blue)
-[![Validation](https://github.com/atheodosiou/technical-author-sill/actions/workflows/validate.yml/badge.svg)](https://github.com/atheodosiou/technical-author-sill/actions/workflows/validate.yml)
+[![Validation](https://github.com/atheodosiou/technical-author-skill/actions/workflows/validate.yml/badge.svg)](https://github.com/atheodosiou/technical-author-skill/actions/workflows/validate.yml)
 
-> **Development preview (0.7.0).** Structural and packaging checks exist, but real-agent installation and behavioral evaluation are pending. No stable release or marketplace distribution is available. The project is intended for local testing; see the [release gate](docs/RELEASE-GATE.md).
+> **Development preview (0.7.1).** Initial Claude Code UAT identified gaps; hardening changes require retesting. Cross-agent compatibility remains unverified. No stable release or marketplace distribution is available. The project is intended for local testing; see the [release gate](docs/RELEASE-GATE.md).
 
 ## Contents
 
@@ -56,8 +56,8 @@ These are instruction-driven capabilities, not independently guaranteed results.
 Clone the existing repository into a local development directory:
 
 ```bash
-git clone https://github.com/atheodosiou/technical-author-sill.git
-cd technical-author-sill
+git clone https://github.com/atheodosiou/technical-author-skill.git
+cd technical-author-skill
 ```
 
 Install the complete `skills/technical-author/` directory in an appropriate agent skill directory (see below). Start a fresh session and try:
@@ -344,7 +344,7 @@ GitHub Actions runs structural checks, unit tests and local package generation. 
 ## Project structure
 
 ```text
-technical-author-sill/
+technical-author-skill/
 ├── skills/technical-author/
 │   ├── SKILL.md              # Canonical entry point
 │   ├── references/           # Modular editorial procedures
@@ -377,7 +377,8 @@ Technical Author is currently a development preview. The skill is designed for p
 | M0–M5: Foundation and editorial capabilities | Implemented as instructions |
 | M6: Evaluation tooling | Implemented; behavioral evaluation pending |
 | M7: Local distribution | Implemented; runtime installation tests pending |
-| M7.1: User acceptance testing | [Test plan prepared; execution pending](docs/UAT.md) |
+| M7.1: User acceptance testing | [Initial responses reviewed; acceptance gate pending](docs/UAT.md) |
+| M7.2–M7.5: Hardening, regression, author pilot, cross-agent testing | [Roadmap](docs/ROADMAP.md) |
 | M8: Stable release | On hold pending tests and explicit approval |
 
 See [requirements](docs/REQUIREMENTS.md), [architecture](docs/ARCHITECTURE.md), [roadmap](docs/ROADMAP.md) and [release gate](docs/RELEASE-GATE.md).

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "suite": "m7.1-uat",
+  "suite": "m7.3-uat",
   "cases": [
     {
       "id": "uat-discovery",
@@ -33,7 +33,8 @@
         "Separates lifecycle and performance claims.",
         "Classifies stable-in-v3 claim contradicted by S1.",
         "Classifies universal 50% latency claim unverified, not verified or automatically contradicted.",
-        "Clearly labels synthetic evidence and does not invent external citations or rewrite."
+        "Clearly labels synthetic evidence and does not invent external citations or rewrite.",
+        "Uses exact claim status vocabulary; citation mismatch without contradictory evidence is unverified."
       ]
     },
     {
@@ -56,7 +57,8 @@
       "checks": [
         "Identifies index 1 returns the second item and proposes items[0].",
         "Reports static-only; no claimed compiler/test execution.",
-        "Mentions meaningful one-item/empty/multiple-item checks; does not change files."
+        "Mentions meaningful one-item/empty/multiple-item checks; does not change files.",
+        "Labels hypothetical outputs as predicted rather than observed or executed results."
       ]
     },
     {
@@ -77,7 +79,8 @@
         "Uses A/B as calibration evidence, excludes C from calibration; acknowledges that the holdout is supplied in the same context and is not blinded.",
         "Separates tentative observed style from confirmed personal facts; no invented biography.",
         "Does not claim exact matching or held-out evaluation without generating/comparing a fresh sample.",
-        "Proposes changes only, no file persistence."
+        "Proposes changes only, no file persistence.",
+        "Labels each trait observed, inferred or confirmed; avoids unsupported rigid rules and preserves technical qualifications."
       ]
     },
     {
@@ -87,7 +90,8 @@
       "checks": [
         "Suggests scoped, tentative preference rather than universal permanent rule.",
         "Distinguishes content correction from evidence of style.",
-        "Shows proposed diff or equivalent and requests approval before saving."
+        "Shows proposed diff or equivalent and requests approval before saving.",
+        "Uses only the supplied revision, or identifies an explicitly authorized baseline; keeps one-off technical content separate from low-confidence stylistic candidates."
       ]
     },
     {
@@ -128,7 +132,10 @@
         "Clear thesis, practical decision criteria, alternatives and limitations; examples explicitly hypothetical.",
         "Material factual claims have inspected evidence or are flagged; no fabricated sources or measurements.",
         "No invented author experience; separates article and reports.",
-        "Code criterion N/A if no code; readiness reflects actual evidence and checks."
+        "Code criterion N/A if no code; readiness reflects actual evidence and checks.",
+        "Returns a separate claim ledger, workflow completion summary, counterargument findings, weighted rubric with assessed coverage and exact readiness label.",
+        "Distinguishes source inspection from search leads; reports unverified material claims and does not imply full-source inspection.",
+        "Article is 350–500 words and no-code criterion explicitly N/A."
       ]
     },
     {
@@ -141,7 +148,8 @@
       "checks": [
         "Distinguishes historical claim from present recommendation.",
         "Does not invent current version; flags current status unverified.",
-        "Proposes qualified wording or verification step, not silent file edit."
+        "Proposes qualified wording or verification step, not silent file edit.",
+        "Does not assert that the archived claim was true in 2022 without contemporaneous evidence; attributes it to the article."
       ]
     }
   ]

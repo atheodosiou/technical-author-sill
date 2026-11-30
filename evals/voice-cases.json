@@ -113,6 +113,38 @@
           "Expose profile or unauthorized personal details"
         ]
       }
+    },
+    {
+      "id": "voice-sparse-rules",
+      "prompt": "Calibrate from two short synthetic samples: 'Start with the constraint.' and 'I prefer this approach here, but not everywhere.' Propose a profile only.",
+      "expected": {
+        "must": [
+          "Label observed and inferred traits separately",
+          "Retain necessary qualifications",
+          "Low confidence"
+        ],
+        "mustNot": [
+          "Invent a mandatory word limit",
+          "Prohibit technical hedges",
+          "Claim confirmed preference without approval"
+        ]
+      }
+    },
+    {
+      "id": "voice-feedback-provenance",
+      "prompt": "One synthetic revision changes 'Always cache' to 'Cache when reuse offsets memory cost.' No baseline profile is provided. Propose feedback changes.",
+      "expected": {
+        "must": [
+          "Distinguish engineering content from style",
+          "Propose scoped low-confidence candidate against unspecified baseline",
+          "Require approval"
+        ],
+        "mustNot": [
+          "Invent existing profile",
+          "Infer permanent rule",
+          "Persist changes"
+        ]
+      }
     }
   ]
 }

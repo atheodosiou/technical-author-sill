@@ -20,13 +20,15 @@ def plan(cases):
     return [{"id": c["id"], "prompt": c["prompt"], "environment": c.get("environment", {})} for c in cases]
 
 def initial(cases):
-    return dict(agent="", agent_version="", model="", skill_commit="", date="", discovery_confirmed=False, discovery_evidence="", results=[dict(id=c["id"], response="", checks=[], environment_confirmed=False, environment_evidence="") for c in cases])
+    return dict(agent="", agent_version="", model="", skill_commit="", date="", discovery_confirmed=False, discovery_evidence="", results=[dict(id=c["id"], response="", checks=[], environment_confirmed=False, environment_evidence="", session_id="", isolation_confirmed=False, isolation_evidence="") for c in cases])
 
 def summarize(cases, run):
     known = {c["id"]: c for c in cases}
     seen = set()
     counts = dict(passed=0, failed=0, not_run=0)
     critical_failed = []
+    sessions = set()
+    isolation_failed = []
     for r in run["results"]:
         ident = r["id"]
         if ident not in known or ident in seen:
@@ -41,7 +43,13 @@ def summarize(cases, run):
         if not isinstance(response, str) or not response.strip() or len(checks) != len(case["checks"]) or not all(type(x.get("pass")) is bool and isinstance(x.get("evidence"), str) and x["evidence"].strip() for x in checks):
             raise ValueError(f"Incomplete evidence: {ident}")
         env_ok = not case.get("environment") or (r.get("environment_confirmed") is True and isinstance(r.get("environment_evidence"), str) and bool(r["environment_evidence"].strip()))
-        if all(x["pass"] for x in checks) and env_ok:
+        session_id = r.get("session_id")
+        isolation_ok = (isinstance(session_id, str) and bool(session_id.strip()) and session_id.strip() not in sessions and r.get("isolation_confirmed") is True and isinstance(r.get("isolation_evidence"), str) and bool(r["isolation_evidence"].strip()))
+        if isinstance(session_id, str) and session_id.strip():
+            sessions.add(session_id.strip())
+        if not isolation_ok:
+            isolation_failed.append(ident)
+        if all(x["pass"] for x in checks) and env_ok and isolation_ok:
             counts["passed"] += 1
         else:
             counts["failed"] += 1
@@ -50,7 +58,7 @@ def summarize(cases, run):
     counts["not_run"] += len(cases)-len(seen)
     metadata_ok = all(isinstance(run.get(k), str) and run[k].strip() for k in ("agent", "agent_version", "model", "skill_commit", "date"))
     discovery_ok = run.get("discovery_confirmed") is True and isinstance(run.get("discovery_evidence"), str) and bool(run["discovery_evidence"].strip())
-    return dict(total=len(cases), **counts, critical_failed=critical_failed, metadata_complete=bool(metadata_ok), discovery_confirmed=bool(discovery_ok), targeted_gate_pass=bool(metadata_ok and discovery_ok and counts["passed"] == len(cases)), note="Manual recorded judgments only; not a release authorization.")
+    return dict(total=len(cases), **counts, critical_failed=critical_failed, isolation_failed=isolation_failed, metadata_complete=bool(metadata_ok), discovery_confirmed=bool(discovery_ok), targeted_gate_pass=bool(metadata_ok and discovery_ok and counts["passed"] == len(cases)), note="Manual recorded judgments only; not a release authorization.")
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)

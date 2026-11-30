@@ -25,3 +25,5 @@ Check whether sources refer to different versions, environments, definitions or 
 
 ## No research access
 Use explicitly supplied sources or accessible local material when sufficient. State their provenance and scope. If material claims cannot be verified, mark them unverified; do not fabricate links or imply that an external source was opened. See [fact checking](fact-checking.md).
+
+Record inspection level for each source: supplied excerpt, directly inspected relevant section, abstract only, discovery lead only, or unavailable. Match verification scope to inspected content; abstracts can support claims they directly state, but not unseen methods or results. Search-result summaries alone cannot verify the underlying source. If retrieval fails, mark affected claims unverified and qualify or remove them in authorized writing; do not imply that background knowledge substitutes for inspected evidence.

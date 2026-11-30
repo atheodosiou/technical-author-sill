@@ -16,3 +16,6 @@ For full writing, run these stages in order; record skipped or unavailable check
 For publish-ready mode, apply stages 5–10 and earlier stages only if needed. Do not silently rewrite an existing article. For targeted modes use only relevant stages.
 
 If tools are unavailable, explain what could not be checked and which claims are affected. Do not replace external verification with model confidence.
+
+## Required full-mode completion check
+Before returning a full write or publish-ready response, explicitly account for each applicable stage above as completed, unavailable, or not applicable, with a reason for anything incomplete. Do not equate drafting with verification. Inspect the final revision for unsupported absolutes and changed claims. Include the separate reports required by the output contract, including claim ledger, code status (or N/A), counterarguments, weighted rubric with coverage, prioritized findings and exact gate status. A concise report is acceptable; omission is not. Targeted requests retain their narrower scope, including explicit readiness-only assessments of supplied review records.
