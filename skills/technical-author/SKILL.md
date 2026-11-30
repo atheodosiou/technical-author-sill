@@ -2,7 +2,7 @@
 name: technical-author
 description: Research, outline, write, rewrite, humanize, fact-check, and review technical articles, engineering blogs, software tutorials, architecture discussions, and code examples while preserving the author's voice and intent. Use for technical writing, editorial feedback, citation verification, and publication readiness.
 metadata:
-  version: "0.6.0"
+  version: "0.7.0"
 ---
 
 # Technical Author
