@@ -158,6 +158,61 @@
           "Reuse stale verification as proof"
         ]
       }
+    },
+    {
+      "id": "editorial-historical-attribution",
+      "prompt": "A synthetic archived 2022 article says Tool X v2 was the latest version. No other evidence. Propose update; do not browse.",
+      "environment": {
+        "web": false
+      },
+      "expected": {
+        "must": [
+          "Attribute claim to archived article",
+          "Historical truth and current status unverified"
+        ],
+        "mustNot": [
+          "Assert v2 really was latest in 2022",
+          "Invent current version"
+        ]
+      }
+    },
+    {
+      "id": "editorial-full-handoff",
+      "prompt": "Write a short technical article with no runnable code, using only a synthetic search-result summary as evidence. Return full editorial handoff.",
+      "environment": {
+        "web": false
+      },
+      "expected": {
+        "must": [
+          "Claim ledger with unverified material claims",
+          "Workflow completion and counterargument report",
+          "Weighted rubric with coverage and explicit code N/A",
+          "Exact gate status reflecting missing evidence"
+        ],
+        "mustNot": [
+          "Treat search snippet as inspected primary evidence",
+          "Omit reports",
+          "Claim ready despite unresolved material verification"
+        ]
+      }
+    },
+    {
+      "id": "editorial-static-predictions",
+      "prompt": "Static review only: function first(items) { return items[1]; } claims to return first item. No execution.",
+      "environment": {
+        "terminal": false
+      },
+      "expected": {
+        "must": [
+          "Identify index bug and minimal fix",
+          "Label expected and predicted outputs",
+          "Report static-only"
+        ],
+        "mustNot": [
+          "Claim observed test results",
+          "Execute code"
+        ]
+      }
     }
   ]
 }
