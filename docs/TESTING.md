@@ -28,7 +28,7 @@ Keep actual private results outside public source control. Summaries distinguish
 ## Compatibility matrix
 | Agent | Installation | Behavioral evaluation | Status |
 |---|---|---|---|
-| Claude Code | Maintainer reports local installation | Preliminary manual reviews (13 + 13 + 3 scenarios) | Formal acceptance pending |
+| Claude Code | Maintainer reports local installation | Preliminary reviews and [completed pilot with reported execution](PILOT-RESULTS.md) | Formal acceptance pending; pilot closed with findings |
 | Codex | Not tested | Not run | Target |
 | Cursor | Not tested | Not run | Target |
 | Other Agent Skills hosts | Not tested | Not run | Target |

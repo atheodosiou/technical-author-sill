@@ -122,5 +122,5 @@ Recheck them before changing formats or requesting publication.
 - [ ] Review metadata, MIT notice and contribution guidance.
 - [ ] Confirm the canonical skill tree is unchanged in the PR diff.
 - [ ] Review CI and inspect both archives and their digests.
-- [ ] Preserve outstanding formal UAT, private pilot and cross-agent evidence gaps.
+- [ ] Preserve formal UAT and cross-agent evidence gaps and the limitations in the [completed pilot](PILOT-RESULTS.md); do not reopen the pilot.
 - [ ] Keep release hold; any later publication requires separate explicit approval.

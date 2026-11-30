@@ -1,9 +1,11 @@
 # M7.4 — Real Author Pilot
 
-Status: **prepared, not run**. This protocol turns the personal pilot outlined in
-[UAT](UAT.md) into a private, repeatable exercise. It adds no behavioral results,
-host compatibility claim or release approval. The [release hold](RELEASE-GATE.md)
-and outstanding formal 13-case UAT remain unchanged.
+Reference protocol and empty worksheets. The maintainer has closed the actual
+pilot as **Completed with findings**; see [final reported results](PILOT-RESULTS.md).
+The reported three-condition comparison does not establish that every control in
+this two-condition reference protocol was followed. Missing controls are disclosed,
+not a request to repeat the pilot. The [release hold](RELEASE-GATE.md) and formal
+13-case UAT evidence gaps remain separate from this closeout.
 
 ## Question and comparison
 
