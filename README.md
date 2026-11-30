@@ -1,4 +1,4 @@
-# Technical Author
+# Technical Author Skill
 
 **Your voice. Verified evidence. Better technical writing.**
 
