@@ -10,7 +10,11 @@
 | M5 Editorial | Counterarguments, scoring, confidentiality, accessibility, gate | Critical defects always block readiness |
 | M6 Evaluation | Regression fixtures, optional deterministic scripts, CI | Reproducible checks and documented model/agent results |
 | M7 Distribution | Packaging, adapters and installation guides | Verified install and smoke tests per claimed agent; no personal data in packages |
-| M7.1 User acceptance testing | Targeted synthetic suite and private author pilot | Recorded real-agent results; all targeted cases pass; issues resolved and retested |
+| M7.1 User acceptance testing | Initial targeted synthetic suite | Initial responses reviewed; unresolved issues recorded privately |
+| M7.2 UAT hardening | Preview 0.7.1 instructions, regression fixtures and protocol | Reviewed fix PR; structural checks pass |
+| M7.3 Regression | Fresh-session targeted suite and affected broader fixtures | All targeted cases pass with recorded metadata, discovery and environment evidence |
+| M7.4 Author pilot | Private holdout and controlled profile/no-profile comparison | Author-approved profile and documented judgments |
+| M7.5 Cross-agent testing | Repeat on each advertised host | Recorded host-specific results and scoped compatibility claims |
 | M8 Stable release | README, examples, license, changelog, contributions and security docs | Reviewed tagged v1.0.0 release with known limitations |
 
 ## Initial priorities
