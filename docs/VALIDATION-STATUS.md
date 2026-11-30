@@ -30,6 +30,6 @@ No new critical findings were identified in these manual focused reviews. This d
 - Repeat all 13 targeted cases on the current revision; resolve failed checks and preserve private result records. Broader behavioral evaluation remains incomplete.
 - Conduct a controlled private author pilot with held-out samples and comparable baseline drafts; assess usefulness, corrections, accuracy and voice without claiming a measured improvement before evaluation.
 - Test Codex, Cursor and other advertised hosts separately. No host runtime compatibility is certified.
-- Complete release criteria, privacy/archive inspection, license decision and explicit maintainer approval.
+- Complete release criteria, final archive inspection and explicit maintainer release approval. MIT has been approved and is included in local preview packages; see [distribution readiness](DISTRIBUTION.md). This adds no host/runtime evidence.
 
 A private pilot can inform development while formal UAT remains pending; it does not waive the gate. Keep raw transcripts, local paths, private profiles and personal samples outside this repository. See [UAT protocol](UAT.md), [testing](TESTING.md), [roadmap](ROADMAP.md) and [release gate](RELEASE-GATE.md).

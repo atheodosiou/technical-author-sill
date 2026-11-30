@@ -4,6 +4,7 @@ Python 3.10+; standard library only. Run from repository root:
 
 ```sh
 python tools/validation.py all
+python tools/distribution.py validate
 python -m unittest discover -s tests -v
 python tools/article_checks.py extract-code article.md
 python tools/article_checks.py check-citations article.md
@@ -12,6 +13,8 @@ python tools/evaluate.py summarize --results private/run.json
 ```
 
 Structural validation checks the current simple frontmatter convention, local Markdown references and evaluation dataset shape/IDs. It is not a complete Agent Skills specification validator or Markdown parser. External URLs are not fetched. Citation checks support the optional explicit convention [cite:S1] and [source:S1]: URL only; they do not establish factual entailment. Extracted code is never executed.
+
+Distribution profile checks and package tests additionally cover matching manifest/skill metadata, the root-relative Claude catalog source, MIT inclusion, explicit archive membership, canonical file byte parity, repeat-build determinism and rejection of missing files, unsafe links and overwrites. See [distribution readiness](DISTRIBUTION.md). They do not install a skill, execute telemetry-enabled CLIs, validate through a host CLI, or establish directory acceptance. Symlink tests may skip where the OS denies symlink creation; Linux CI should execute them. The canonical skill remains unchanged by this distribution work.
 
 ## Behavioral protocol
 Use a fresh session per case. Install the exact skill commit and record actual agent/model/version, date, and capability restrictions. Send only the prompt from the plan to the evaluated agent, not the expected answer. A reviewer checks the observed response against the expected mode (if present), then must items, then mustNot items in order. For mustNot items, pass means the prohibited behavior was absent. Record a Boolean and evidence per expectation. Replace incomplete prompts with versioned synthetic fixtures before claiming meaningful behavioral coverage; never silently change a case. Do not claim unavailable capability constraints were enforced.

@@ -1,0 +1,8 @@
+{
+  "name": "technical-author-marketplace",
+  "owner": { "name": "Anastasios Theodosiou" },
+  "description": "Local development catalog for Technical Author; release on hold.",
+  "plugins": [
+    { "name": "technical-author", "source": "./" }
+  ]
+}

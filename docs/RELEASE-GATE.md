@@ -6,7 +6,7 @@ Do not create Git tags, GitHub Releases, registry uploads, marketplace listings,
 
 Before proposing a release:
 - Complete structural checks and package tests.
-- Inspect archive contents for private data and verify the license decision.
+- Inspect archive contents for private data and verify the approved MIT notice is included.
 - Run installation smoke tests on each advertised agent/version.
 - Execute meaningful behavioral evaluations using synthetic fixtures and authorized private samples; record failures, not-run cases and limitations.
 - Resolve critical defects and review compatibility claims.
@@ -16,4 +16,4 @@ No official marketplace acceptance or agent compatibility is implied. Packaging 
 
 ## Current checkpoint (preview 0.7.2)
 
-The hardening PR CI passed structural checks, 27 unit tests and local package generation. Preliminary Claude Code response reviews have been performed; complete formal targeted UAT, private author effectiveness evaluation, host-specific compatibility evidence, archive/privacy inspection and license decision remain release requirements. See [validation status](VALIDATION-STATUS.md). Development may continue with a controlled private author pilot without waiving any acceptance requirement. No release approval has been granted.
+The hardening PR CI passed structural checks, 27 unit tests and local package generation. Preliminary Claude Code response reviews have been performed; complete formal targeted UAT, private author effectiveness evaluation, host-specific compatibility evidence and final archive inspection remain release requirements. The maintainer agreed to MIT; distribution readiness adds the license and local packaging/profile checks without changing the canonical skill or preview version. See [distribution readiness](DISTRIBUTION.md) and [validation status](VALIDATION-STATUS.md). Development may continue with a controlled private author pilot without waiving any acceptance requirement. No release approval has been granted.
