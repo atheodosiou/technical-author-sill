@@ -3,13 +3,20 @@ import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import AnnotatedPage from '../components/AnnotatedPage.astro';
 import {
-  VERSION, TAG, REPO, RELEASE, SKILL_ZIP, PLUGIN_ZIP, SHA256SUMS, repoFile, url,
+  VERSION, TAG, REPO, RELEASE, SKILL_ZIP, PLUGIN_ZIP, SHA256SUMS, SKILLS_SH, repoFile, url,
   features, modes, examples, pipeline, claimStatuses, readiness, rubric, pilot, agents, milestones,
 } from '../data/site';
 
 const maxScore = 100;
 
 const installTabs = [
+  {
+    id: 'skills-sh',
+    label: 'skills.sh',
+    intro: 'Install from the skills.sh listing with the skills CLI (needs Node.js). It fetches the skill from the GitHub repository, so it is not pinned to the release tag or covered by SHA256SUMS; use the standalone ZIP for the exact checksummed release.',
+    code: `npx skills add ${REPO} --skill technical-author`,
+    lang: 'bash',
+  },
   {
     id: 'standalone',
     label: 'Standalone skill',
@@ -329,6 +336,7 @@ const faqs = [
         <a class="btn btn-primary" href={SKILL_ZIP}><Icon name="download" /> Standalone ZIP</a>
         <a class="btn btn-ghost" href={PLUGIN_ZIP}><Icon name="download" /> Plugin ZIP</a>
         <a class="btn btn-ghost" href={SHA256SUMS}><Icon name="lock" /> SHA256SUMS</a>
+        <a class="btn btn-ghost" href={SKILLS_SH}><Icon name="external" /> View on skills.sh</a>
       </div>
 
       <div class="tabs" data-tabs>

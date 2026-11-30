@@ -84,7 +84,7 @@ For host discovery and behavioral checks, use [installation](INSTALLATION.md),
 | Claude Code custom marketplace | Local manifest and root-relative catalog | Installed CLI validation and isolated install/discovery/behavior tests; authorization before remote marketplace promotion. |
 | Codex standalone / portable plugin | Canonical folder and portable manifest | Recorded host/version-specific discovery and behavior evidence; no install performed. |
 | Cursor | Canonical skill retained | Current client format and runtime verification; no Cursor adapter, submission or compatibility claim. |
-| skills.sh | Existing `skills/technical-author/SKILL.md` layout | Separately authorized CLI installation test; no install or indexing action performed. Its documentation describes installation telemetry driving rankings. |
+| skills.sh | Listed at [skills.sh/atheodosiou/technical-author-skill/technical-author](https://www.skills.sh/atheodosiou/technical-author-skill/technical-author) from the existing `skills/technical-author/SKILL.md` layout (checked 2026-12-01); install command documented in [installation](INSTALLATION.md#install-with-skillssh) | Recorded CLI install and discovery test per host. The CLI installs from the repository, not the checksummed release assets. Its documentation describes installation telemetry driving rankings. |
 | Anthropic, OpenAI or Cursor public directories | Requirements research only | Separate approval and current submission checks; no submission performed or acceptance claimed. |
 
 ### Deferred submission decisions
@@ -124,7 +124,7 @@ Recheck them before changing formats or requesting publication.
 | [OpenAI submission guide](https://developers.openai.com/plugins/deploy/submission.md) | Skills-only packaging differs from MCP review; upload, submission and publication are distinct steps. |
 | [Codex local skills](https://developers.openai.com/codex/skills.md) | Repository `.agents/skills` and user skill discovery paths. |
 | [Cursor official plugin repository](https://github.com/cursor/plugins/blob/main/README.md) | Cursor's repository uses `.cursor-plugin/plugin.json`. The [plugin reference](https://cursor.com/docs/reference/plugins) redirected to an inaccessible documentation destination during this review; no new adapter is inferred from that failure. |
-| [skills.sh documentation](https://skills.sh/docs) and [FAQ](https://skills.sh/docs/faq) | GitHub-based CLI installation and telemetry-driven directory ranking; CLI not executed. |
+| [skills.sh documentation](https://skills.sh/docs) and [FAQ](https://skills.sh/docs/faq) | GitHub-based CLI installation and telemetry-driven directory ranking. The skill is now listed there; the CLI was not executed in this repository's checks. |
 
 ## Review for subsequent distribution changes
 

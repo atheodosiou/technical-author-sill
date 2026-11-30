@@ -7,6 +7,7 @@ export const DOWNLOAD = `${REPO}/releases/download/${TAG}`;
 export const SKILL_ZIP = `${DOWNLOAD}/technical-author-${VERSION}-beta-skill.zip`;
 export const PLUGIN_ZIP = `${DOWNLOAD}/technical-author-${VERSION}-beta-plugin.zip`;
 export const SHA256SUMS = `${DOWNLOAD}/SHA256SUMS`;
+export const SKILLS_SH = 'https://www.skills.sh/atheodosiou/technical-author-skill/technical-author';
 /** Link to a file in the repository at the released tag. */
 export const repoFile = (path: string) => `${REPO}/blob/${TAG}/${path}`;
 
