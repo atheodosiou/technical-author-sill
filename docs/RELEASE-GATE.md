@@ -1,19 +1,41 @@
-# Release gate — publication on hold
+# Release controls
 
-The maintainer explicitly requires testing before public distribution. This milestone prepares local installation only.
+## Approved and published: 0.7.2 GitHub beta
 
-Do not create Git tags, GitHub Releases, registry uploads, marketplace listings, submissions, or automated publishing workflows until the maintainer explicitly authorizes publication after reviewing results. Ordinary development PRs in the existing public repository are not release approval.
+The maintainer explicitly approved merging [PR #16](https://github.com/atheodosiou/technical-author-skill/pull/16)
+and publishing **0.7.2 as a GitHub beta pre-release** with the disclosed findings.
+That limited approval is recorded in the
+[merge commit](https://github.com/atheodosiou/technical-author-skill/commit/716dee40f018d6000078179299fa9b009beab3a6).
 
-Before proposing a release:
-- Complete structural checks and package tests.
-- Inspect archive contents for private data and verify the approved MIT notice is included.
-- Run installation smoke tests on each advertised agent/version.
-- Execute meaningful behavioral evaluations using synthetic fixtures and authorized private samples; record failures, not-run cases and limitations.
-- Resolve critical defects and review compatibility claims.
-- Obtain explicit maintainer approval for version, artifacts and destination.
+The [release](https://github.com/atheodosiou/technical-author-skill/releases/tag/v0.7.2)
+was published on **2026-12-01 (Europe/Athens)**. Tag `v0.7.2` points to commit
+`716dee40f018d6000078179299fa9b009beab3a6`; canonical skill subtree
+`92e7676e9fceb7adf784239239636290cf79f9c4` is unchanged. The two ZIPs and
+`SHA256SUMS` are uploaded. GitHub's SHA-256 digests for all three assets match
+the approved local artifacts. See [download and checksum instructions](INSTALLATION.md).
 
-No official marketplace acceptance or agent compatibility is implied. Packaging is local only; no release workflow is installed.
+This publication does not turn the [completed pilot's limitations](PILOT-RESULTS.md)
+into passed checks. Formal targeted UAT and cross-agent runtime compatibility
+remain unestablished. The pilot is closed with findings; no new pilot or article
+correction cycle is requested by this publication record.
 
-## Current checkpoint (preview 0.7.2)
+## Approval still required for other publication
 
-Distribution readiness and MIT are in place; the existing distribution CI passed 39 tests and both local package builds. The maintainer has closed [M7.4 as Completed with findings](PILOT-RESULTS.md), with no further pilot/correction cycle requested. Its qualitative judgments and supplied execution report do not certify formal targeted UAT or cross-agent compatibility. Those evidence gaps remain disclosed; closing the pilot does not mark them passed. [Beta release notes](BETA-RELEASE-NOTES.md) are prepared for a separate, explicit decision on version, artifacts, source and destination, including acknowledgment of known limitations. No release approval has been granted and the hold remains active.
+The exception covers this GitHub beta only. Further tags/releases, stable-release
+claims, registry uploads, official marketplace listings/submissions and publishing
+automation require separate explicit maintainer authorization. Ordinary development
+PRs do not provide it. No directory acceptance is claimed and no publishing
+workflow is installed.
+
+Before a future release decision:
+
+- Review structural/package checks and the exact archive contents, including MIT.
+- Match compatibility claims to actual host/version-specific evidence.
+- Disclose behavioral failures, cases not run and evidence limitations.
+- Resolve critical defects relevant to the intended scope.
+- Obtain explicit approval of the concrete version, source, artifacts and destination.
+
+Stable-release acceptance remains separate from the limited beta decision. Do not
+repeat the private pilot or infer new test obligations from these documentation
+updates. The tagged source is the snapshot approved before publication; this
+record in subsequent documentation records the completed publication.

@@ -1,7 +1,9 @@
 # Technical Author 0.7.2 — Beta
 
-Draft for maintainer approval. Proposed GitHub tag: `v0.7.2`; mark the GitHub
-Release as a **pre-release**. No tag or Release has been created by this preparation.
+Published as a [GitHub pre-release](https://github.com/atheodosiou/technical-author-skill/releases/tag/v0.7.2)
+on **2026-12-01 (Europe/Athens)**, tag `v0.7.2`, after explicit maintainer approval.
+The two approved ZIPs and `SHA256SUMS` are available on the release page.
+See [installation](INSTALLATION.md) for downloads and checksum verification.
 
 ## Included
 

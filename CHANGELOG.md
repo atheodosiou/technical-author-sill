@@ -1,19 +1,23 @@
 # Changelog
 
-This records development checkpoints, not published releases or Git tags.
+This records the published beta and earlier development checkpoints. Earlier
+checkpoint headings do not imply historical public releases or tags.
 
 ## Unreleased
-- Close M7.4 as Completed with findings from the maintainer's final assessment;
-  record reported execution, qualitative comparison and evidence limitations.
-- Prepare beta release notes without changing the canonical skill or repeating
-  the private pilot/tests; publication still requires explicit approval.
-- Distribution readiness: portable plugin manifest, local Claude marketplace catalog,
-  MIT license, contribution/issue templates and offline distribution/package checks.
-- Both preview archives include the MIT notice; the plugin archive reuses the
-  unchanged canonical skill. Preview remains 0.7.2 and release hold remains active.
+- Public download, checksum and installation documentation for the published beta.
+- Formal UAT and cross-agent evidence remain incomplete; no repeat pilot campaign
+  is introduced. Stable/further publication requires separate maintainer approval.
+
+## 0.7.2 Beta — 2026-12-01
+
+- [GitHub pre-release](https://github.com/atheodosiou/technical-author-skill/releases/tag/v0.7.2)
+  published after explicit maintainer approval, with standalone/plugin ZIPs and SHA256SUMS.
+- Canonical skill unchanged by distribution; MIT notice included in both archives.
+- Portable plugin manifest, local Claude catalog, contribution guidance and offline
+  distribution/package checks are included in the released source.
+- M7.4 closed as Completed with findings; qualitative comparison, reported execution
+  and evidence limits disclosed. No private pilot tests were repeated for publication.
 - Reference pilot protocol and empty private worksheets remain available for future use.
-- Complete targeted UAT evidence and host-specific compatibility evaluation.
-- Stable distribution remains subject to maintainer approval and the release gate.
 
 ## 0.7.2 — Focused hardening
 - Require scoped bundled reference loading and distinguish reading instructions from modifying files or browsing.
