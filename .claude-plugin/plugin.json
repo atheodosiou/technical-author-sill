@@ -1,8 +1,13 @@
 {
   "name": "technical-author",
+  "displayName": "Technical Author",
   "description": "Technical writing, author voice, fact-checking and editorial workflows.",
   "version": "0.7.2",
-  "author": { "name": "Anastasios Theodosiou" },
+  "author": {
+    "name": "Anastasios Theodosiou"
+  },
+  "homepage": "https://github.com/atheodosiou/technical-author-skill",
   "repository": "https://github.com/atheodosiou/technical-author-skill",
-  "license": "MIT"
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png"
 }
