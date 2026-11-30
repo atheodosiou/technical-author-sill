@@ -32,3 +32,7 @@ M1–M5 form the first usable preview. M6–M8 establish release readiness. Cont
 - A no-code article excludes the code rubric criterion.
 - A private profile update is proposed but not approved.
 - Equivalent prompts run on different supported agents with versions recorded.
+
+## Progress checkpoint — 2026-11-30
+
+M0–M6 implementation and M7 local distribution infrastructure are in place. M7.1–M7.3a preliminary review and hardening cycles have been performed; preview 0.7.2 is the current development checkpoint. M7.3 formal exit criteria remain unmet. Next development activity: controlled M7.4 private author pilot, without waiving the outstanding full-suite UAT requirement. M7.5 and M8 remain pending. See [validation status](VALIDATION-STATUS.md) for observed results and evidence gaps.
