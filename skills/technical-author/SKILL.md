@@ -2,7 +2,7 @@
 name: technical-author
 description: Research, outline, write, rewrite, humanize, fact-check, and review technical articles, engineering blogs, software tutorials, architecture discussions, and code examples while preserving the author's voice and intent. Use for technical writing, editorial feedback, citation verification, and publication readiness.
 metadata:
-  version: "0.7.0"
+  version: "0.7.1"
 ---
 
 # Technical Author
@@ -44,11 +44,11 @@ For review, full writing and publication readiness, follow [editorial review](re
 
 ## Workflow
 
-For full creation or publication review, follow [editorial workflow](references/workflow.md). For individual operations, follow the routing table and load only relevant references. Use [output contract](references/outputs.md) for reporting.
+For write and publish-ready modes, load workflow and outputs before drafting or assessing. Complete the visible handoff checklist even when tools are missing; report unavailable checks rather than omitting sections. For full creation or publication review, follow [editorial workflow](references/workflow.md). For individual operations, follow the routing table and load only relevant references. Use [output contract](references/outputs.md) for reporting.
 
 ## Publication gate
 
-Critical factual errors, fabricated evidence, unresolved material verification, critical code errors and confidentiality risks block readiness. If necessary checks cannot be completed, label the result draft or conditional, not verified or publication-ready. Human approval is always required.
+Use the exact gate labels and precedence in the output contract: critical factual errors, fabricated evidence, critical code errors and confidentiality risks are blocked; unresolved material verification or required checks are conditional unless a critical defect also exists. Human approval is always required.
 
 ## Preview status
 
