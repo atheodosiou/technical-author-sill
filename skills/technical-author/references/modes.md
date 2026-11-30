@@ -19,3 +19,5 @@ Select one primary mode and only necessary supporting passes. Explicit mode over
 | update-article | Refresh existing article | Identify dated claims, verify current versions, propose or make requested changes | Changes and evidence |
 
 A request to fix grammar only must not trigger research, scoring, or full rewriting. Research-only and review-only modes must not change source files unless requested. If the task is ambiguous, prefer the least invasive useful mode.
+
+For calibration, feedback, and voice-sensitive edits, follow [author voice and intent](voice.md). Calibration includes proposed profile updates, not automatic persistence.
