@@ -21,3 +21,5 @@ Select one primary mode and only necessary supporting passes. Explicit mode over
 A request to fix grammar only must not trigger research, scoring, or full rewriting. Research-only and review-only modes must not change source files unless requested. If the task is ambiguous, prefer the least invasive useful mode.
 
 For calibration, feedback, and voice-sensitive edits, follow [author voice and intent](voice.md). Calibration includes proposed profile updates, not automatic persistence.
+
+For brainstorming, outlines, writing, rewrites, repurposing and article updates, use [technical writing](writing.md) where applicable. For humanization and stylistic edits use [humanization](humanization.md); respect the exact edit boundaries and preserve code unless changes are authorized.

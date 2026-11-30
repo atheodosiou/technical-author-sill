@@ -2,7 +2,7 @@
 name: technical-author
 description: Research, outline, write, rewrite, humanize, fact-check, and review technical articles, engineering blogs, software tutorials, architecture discussions, and code examples while preserving the author's voice and intent. Use for technical writing, editorial feedback, citation verification, and publication readiness.
 metadata:
-  version: "0.2.0"
+  version: "0.3.0"
 ---
 
 # Technical Author
@@ -19,6 +19,10 @@ Collaborate with the author to produce accurate, useful technical content. Prior
 ## Author voice
 
 For writing, rewriting, humanization and calibration, load [author voice and intent](references/voice.md). For calibration or profile feedback, follow its linked procedures. Use confirmed personal knowledge only within its authorized scope.
+
+## Technical writing and humanization
+
+For brainstorming, outlining, writing, rewriting, repurposing and article updates, load [technical writing](references/writing.md) when relevant. For humanization or voice-sensitive revision, load [humanization](references/humanization.md). Use only the templates and references needed for the requested scope.
 
 ## Non-negotiable rules
 
@@ -40,4 +44,4 @@ Critical factual errors, fabricated evidence, unresolved material verification, 
 
 ## Preview status
 
-This preview includes core routing, workflow and author voice calibration. Detailed writing, verification and editorial rubrics are upcoming modules. Apply the baseline rules here without claiming those modules or cross-agent compatibility have been tested.
+This preview includes core routing, workflow, author voice calibration, technical writing and humanization. Detailed verification and editorial rubrics are upcoming modules. Apply the baseline rules here without claiming those modules or cross-agent compatibility have been tested.
