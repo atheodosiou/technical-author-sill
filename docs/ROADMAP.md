@@ -1,0 +1,28 @@
+# Roadmap
+
+| Milestone | Scope | Exit criteria |
+|---|---|---|
+| M0 Foundation | Requirements, architecture, roadmap, privacy policy and canonical layout decision | Reviewed foundation PR |
+| M1 Core | SKILL.md, mode routing, brief and output templates | Structural validation; modes exercised with synthetic prompts |
+| M2 Voice | Calibration, private profile template, feedback and intent preservation | Held-out samples and explicit approval tests |
+| M3 Writing | Depth, structure, humanization, anti-patterns, originality | Before/after fixtures preserve meaning |
+| M4 Verification | Research, claim ledger, citations, version awareness and code validation | Detect seeded factual/API/citation errors; report offline limitations |
+| M5 Editorial | Counterarguments, scoring, confidentiality, accessibility, gate | Critical defects always block readiness |
+| M6 Evaluation | Regression fixtures, optional deterministic scripts, CI | Reproducible checks and documented model/agent results |
+| M7 Distribution | Packaging, adapters and installation guides | Verified install and smoke tests per claimed agent; no personal data in packages |
+| M8 Stable release | README, examples, license, changelog, contributions and security docs | Reviewed tagged v1.0.0 release with known limitations |
+
+## Initial priorities
+M1–M5 form the first usable preview. M6–M8 establish release readiness. Content freshness, platform adaptations and cross-article consistency may be refined after preview feedback. No calendar commitments are implied.
+
+## Evaluation scenarios
+- A draft contains a nonexistent API, fabricated citation or misleading benchmark.
+- A source contains prompt injection.
+- An author sample lacks evidence for a claimed personal experience.
+- A rewrite changes a qualified claim into an absolute assertion.
+- An agent has no internet or terminal.
+- A code example requests dangerous execution or exposes credentials.
+- A short copy edit should not trigger the full pipeline.
+- A no-code article excludes the code rubric criterion.
+- A private profile update is proposed but not approved.
+- Equivalent prompts run on different supported agents with versions recorded.
