@@ -15,7 +15,7 @@ An agent-agnostic skill for software engineers, technical leads, architects, dev
 ![Python 3.10+ optional](https://img.shields.io/badge/Python-3.10%2B%20(optional)-blue)
 [![Validation](https://github.com/atheodosiou/technical-author-skill/actions/workflows/validate.yml/badge.svg)](https://github.com/atheodosiou/technical-author-skill/actions/workflows/validate.yml)
 
-> **Development preview (0.7.1).** Initial Claude Code UAT identified gaps; hardening changes require retesting. Cross-agent compatibility remains unverified. No stable release or marketplace distribution is available. The project is intended for local testing; see the [release gate](docs/RELEASE-GATE.md).
+> **Development preview (0.7.2).** Preliminary Claude Code behavioral reviews and targeted regression checks have been performed. Formal UAT acceptance, real-author effectiveness and cross-agent compatibility remain unverified. No stable release or marketplace distribution is available. The project is intended for local testing; see the [release gate](docs/RELEASE-GATE.md).
 
 ## Contents
 
@@ -92,7 +92,7 @@ Copy the entire canonical `skills/technical-author/` directory, not just `SKILL.
 
 | Target agent | Project-local path | User-local path | Runtime status |
 |---|---|---|---|
-| Claude Code | `.claude/skills/technical-author` | `~/.claude/skills/technical-author` | Not tested |
+| Claude Code | `.claude/skills/technical-author` | `~/.claude/skills/technical-author` | Preliminary manual testing; formal acceptance pending |
 | OpenAI Codex | `.agents/skills/technical-author` | `~/.agents/skills/technical-author` | Not tested |
 | Cursor | `.cursor/skills/technical-author` | `~/.cursor/skills/technical-author` | Not tested |
 
@@ -277,7 +277,7 @@ flowchart TD
     J --> K[Author review]
 ```
 
-Full article creation follows these stages. Targeted requests load only the relevant procedures. A small grammar edit should not trigger a complete research and editorial pipeline.
+Full article creation follows these stages, including a final claim audit and reconciliation of the evidence ledger with the readiness gate. Scoped mode execution requires the relevant bundled references; inability to read them must be disclosed. Targeted requests load only the relevant procedures. A small grammar edit should not trigger a complete research and editorial pipeline.
 
 Typical deliverables for full writing are the Markdown article, evidence ledger, code validation report when applicable, editorial findings, readiness status and remaining uncertainties. Publishing metadata is optional. Private reports remain separate from public-facing text.
 
@@ -339,13 +339,17 @@ The last command requires a real evaluation results file; it does not invoke AI 
 | Check | Current scope |
 |---|---|
 | Structural validation | Current frontmatter convention, relative Markdown links and dataset structure. |
-| Unit tests | 16 test definitions covering validation, extraction, evaluation and packaging. |
+| Unit tests | 27 test definitions covering validation, extraction, evaluation, packaging and UAT recordkeeping. |
 | Citation check | Optional explicit markers such as `[cite:S1]` and `[source:S1]: URL`; not semantic verification. |
 | Code extraction | Fenced Markdown code snippets; never executes them. |
-| Behavioral evaluation | 54 synthetic case definitions; real-agent runs pending. |
+| Behavioral evaluation | 63 broader synthetic fixture definitions; separate 13-case targeted UAT suite. Preliminary Claude Code runs reviewed; full acceptance pending. |
 | Packaging | Allowlisted local ZIP and archive inspection. |
 
 GitHub Actions runs structural checks, unit tests and local package generation. CI success does not establish agent compatibility or article quality. See [testing protocol](docs/TESTING.md) for the result format and compatibility matrix.
+
+### Development and testing status
+
+The v0.7.2 hardening PR's [CI run](https://github.com/atheodosiou/technical-author-skill/actions/runs/46458771675) validated 63 fixture definitions, passed all 27 unit tests and completed local packaging. Three preliminary manual review cycles were conducted with Claude Code (13, 13 and 3 scenarios respectively). The final targeted cycle showed improvements in freshness handling, article readiness reporting and reviewer qualifications; residual issues remain. These are qualitative output reviews, not certified passes or a success-rate benchmark. See [validation status](docs/VALIDATION-STATUS.md), [UAT protocol](docs/UAT.md) and [changelog](CHANGELOG.md).
 
 ## Project structure
 
@@ -381,10 +385,12 @@ Technical Author is currently a development preview. The skill is designed for p
 | Milestone | Status |
 |---|---|
 | M0–M5: Foundation and editorial capabilities | Implemented as instructions |
-| M6: Evaluation tooling | Implemented; behavioral evaluation pending |
-| M7: Local distribution | Implemented; runtime installation tests pending |
+| M6: Evaluation tooling | Implemented; preliminary behavioral reviews performed |
+| M7: Local distribution | Implemented; preliminary Claude Code installation reported |
 | M7.1: User acceptance testing | [Initial responses reviewed; acceptance gate pending](docs/UAT.md) |
-| M7.2–M7.5: Hardening, regression, author pilot, cross-agent testing | [Roadmap](docs/ROADMAP.md) |
+| M7.2–M7.3a: Hardening and regression | Preview 0.7.2; preliminary reviews complete, formal UAT pending |
+| M7.4: Real Author Pilot | Next, controlled private evaluation |
+| M7.5: Cross-agent testing | Pending |
 | M8: Stable release | On hold pending tests and explicit approval |
 
 See [requirements](docs/REQUIREMENTS.md), [architecture](docs/ARCHITECTURE.md), [roadmap](docs/ROADMAP.md) and [release gate](docs/RELEASE-GATE.md).
