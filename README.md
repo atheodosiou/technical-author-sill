@@ -15,7 +15,7 @@ An agent-agnostic skill for software engineers, technical leads, architects, dev
 ![Python 3.10+ optional](https://img.shields.io/badge/Python-3.10%2B%20(optional)-blue)
 [![Validation](https://github.com/atheodosiou/technical-author-skill/actions/workflows/validate.yml/badge.svg)](https://github.com/atheodosiou/technical-author-skill/actions/workflows/validate.yml)
 
-> **Development preview (0.7.2).** Preliminary Claude Code behavioral reviews and targeted regression checks have been performed. Formal UAT acceptance, real-author effectiveness and cross-agent compatibility remain unverified. No stable release or marketplace distribution is available. The project is intended for local testing; see the [release gate](docs/RELEASE-GATE.md).
+> **Development preview (0.7.2).** The [Real Author Pilot is completed with findings](docs/PILOT-RESULTS.md), including qualitative author preference and reported code execution. General author-effectiveness gains, formal UAT acceptance and cross-agent compatibility are not established. No stable release or marketplace distribution is available. Beta distribution is being prepared; see the [release gate](docs/RELEASE-GATE.md).
 
 ## Contents
 
@@ -394,7 +394,7 @@ Technical Author is currently a development preview. The skill is designed for p
 | M7: Local distribution | Implemented; preliminary Claude Code installation reported |
 | M7.1: User acceptance testing | [Initial responses reviewed; acceptance gate pending](docs/UAT.md) |
 | M7.2–M7.3a: Hardening and regression | Preview 0.7.2; preliminary reviews complete, formal UAT pending |
-| M7.4: Real Author Pilot | [Protocol and private worksheets prepared](docs/AUTHOR-PILOT.md); actual pilot not run |
+| M7.4: Real Author Pilot | [Completed with findings](docs/PILOT-RESULTS.md); closed by maintainer |
 | M7.5: Cross-agent testing | Pending |
 | M8: Stable release | On hold pending tests and explicit approval |
 

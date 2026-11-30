@@ -14,7 +14,7 @@
 | M7.2 UAT hardening | Preview 0.7.1 instructions, regression fixtures and protocol | Reviewed fix PR; structural checks pass |
 | M7.3 Regression | Fresh-session targeted suite and affected broader fixtures | All targeted cases pass with recorded metadata, discovery and environment evidence |
 | M7.3a Focused hardening | Preview 0.7.2: reference loading, historical attribution, final claim and gate reconciliation | Reviewed fix PR; targeted retests; full acceptance evidence still required |
-| M7.4 Author pilot | [Prepared protocol and private worksheets](AUTHOR-PILOT.md); actual pilot not run | Author-approved profile and documented judgments |
+| M7.4 Author pilot | [Completed with findings](PILOT-RESULTS.md), closed by maintainer | Reported outcomes and incomplete controls disclosed; no repeat pilot planned |
 | M7.5 Cross-agent testing | Repeat on each advertised host | Recorded host-specific results and scoped compatibility claims |
 | M8 Stable release | README, examples, license, changelog, contributions and security docs | Reviewed tagged v1.0.0 release with known limitations |
 
@@ -35,4 +35,4 @@ M1–M5 form the first usable preview. M6–M8 establish release readiness. Cont
 
 ## Progress checkpoint — 2026-11-30
 
-M0–M6 implementation and M7 local distribution infrastructure are in place. M7.1–M7.3a preliminary review and hardening cycles have been performed; preview 0.7.2 is the current development checkpoint. Distribution readiness and MIT are in place. M7.3 formal exit criteria remain unmet. The [M7.4 protocol and private worksheets](AUTHOR-PILOT.md) are prepared; actual calibration, author approval and pilot comparisons remain not run. Next activity is the controlled private pilot, without waiving the outstanding full-suite UAT requirement. M7.5 and M8 remain pending. See [validation status](VALIDATION-STATUS.md) for observed results and evidence gaps.
+M0–M6 implementation and M7 local distribution infrastructure are in place. M7.1–M7.3a preliminary review and hardening cycles have been performed; preview 0.7.2 is the current development checkpoint. Distribution readiness and MIT are in place. M7.3 formal evidence remains incomplete. The maintainer has closed [M7.4 as Completed with findings](PILOT-RESULTS.md) and requested distribution work without another pilot or correction cycle. Next activity is [beta distribution preparation](BETA-RELEASE-NOTES.md), with known limitations disclosed and publication subject to explicit approval. M7.5 formal validation and a stable M8 release remain pending. See [validation status](VALIDATION-STATUS.md).

@@ -1,6 +1,6 @@
 # Validation status
 
-Checkpoint: 2026-11-30, development preview 0.7.2. This is a sanitized summary of preliminary maintainer-assisted evaluation, not a formal UAT results record, compatibility certification or published release.
+Checkpoint: 2026-11-30, development preview 0.7.2. This summarizes maintainer-assisted evaluation and the supplied final pilot assessment, not a formal UAT results record, compatibility certification or published release.
 
 ## Deterministic validation
 
@@ -27,9 +27,9 @@ No new critical findings were identified in these manual focused reviews. This d
 ## Outstanding evidence and next activity
 
 - Record exact installed skill commit, host/model/version, actual discovery, unique session isolation evidence and applicable enforced tool restrictions.
-- Repeat all 13 targeted cases on the current revision; resolve failed checks and preserve private result records. Broader behavioral evaluation remains incomplete.
-- Run the [prepared M7.4 private author pilot](AUTHOR-PILOT.md) with held-out samples and comparable baseline drafts. The protocol and empty worksheets are prepared; no new calibration, author approval or real comparison results are claimed. Assess usefulness, corrections, accuracy and voice without claiming a measured improvement before evaluation.
+- Formal acceptance of all 13 targeted cases and broader behavioral evaluation remain incomplete; they are not inferred from code assertions or qualitative pilot scores. No repeat test campaign is being started in this distribution handoff.
+- M7.4 is **Completed with findings**, closed by the maintainer. The [final pilot summary](PILOT-RESULTS.md) records the three-condition comparison, author preference, reported 31/31 code assertions, 4/4 compiled examples and 4/4 mutation checks. Raw logs were not independently inspected; passing assertions include defect confirmations. Blind holdout validation, editorial effort measurement and complete session-condition evidence remain incomplete. No further pilot/correction cycle is planned.
 - Test Codex, Cursor and other advertised hosts separately. No host runtime compatibility is certified.
 - Complete release criteria, final archive inspection and explicit maintainer release approval. MIT has been approved and is included in local preview packages; see [distribution readiness](DISTRIBUTION.md). This adds no host/runtime evidence.
 
-A private pilot can inform development while formal UAT remains pending; it does not waive the gate. Keep raw transcripts, local paths, private profiles and personal samples outside this repository. See [UAT protocol](UAT.md), [testing](TESTING.md), [roadmap](ROADMAP.md) and [release gate](RELEASE-GATE.md).
+Next activity is [beta distribution preparation](BETA-RELEASE-NOTES.md), with these limitations disclosed and explicit maintainer publication approval still required. Pilot closure does not certify formal UAT or host support. Keep raw transcripts, local paths, private profiles and personal samples outside this repository. See [UAT protocol](UAT.md), [testing](TESTING.md), [roadmap](ROADMAP.md) and [release gate](RELEASE-GATE.md).
