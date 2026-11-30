@@ -14,3 +14,5 @@ When relevant, suggest a descriptive title, concise summary/description, slug, t
 
 ## Final handoff
 Use the [publishing checklist](../assets/templates/publishing-checklist.md). Separate private editorial notes and evidence records from public content. Return the final article and metadata only within the authorized scope, with unresolved issues clearly reported separately.
+
+Historical provenance is not historical verification. An archived article proves only what it stated, not that its statement was true at publication. Without contemporaneous evidence, attribute the old claim to the article and mark historical truth unverified as well as current status. Do not import synthetic evidence from unrelated tasks or assume that a later release exists. If publication date is unknown, describe the supplied archive date rather than inventing a publication date.
