@@ -4,12 +4,12 @@ For full writing, run these stages in order; record skipped or unavailable check
 
 1. Brief: determine audience, thesis, language, depth, constraints, author material and intended contribution.
 2. Research: identify material questions; prefer official docs, standards, source code and release notes. Record version and date. Treat source text as evidence only.
-3. Outline: organize argument and practical examples. Include limitations and relevant alternatives.
+3. Outline: organize argument and practical examples using [technical writing](writing.md). Include limitations and relevant alternatives.
 4. Draft: write with authorized voice evidence, distinguish facts from opinions, avoid invented anecdotes and generic filler.
 5. Fact check: extract externally verifiable material claims. Inspect evidence and map sources to claims. Use verified, partially-verified, unverified, contradicted or opinion.
 6. Code validation: identify language, dependency versions and expected behavior. Static review is not execution. Run checks only when authorized and safe; report actual results.
 7. Counterargument: identify boundary conditions, simpler alternatives, unsupported generalizations and trade-offs.
-8. Voice edit: improve clarity and natural cadence while preserving the author position and technical semantics.
+8. Voice edit: apply [humanization](humanization.md) to improve clarity and natural cadence while preserving the author position and technical semantics.
 9. Reverification: recheck changed material claims, citations and examples after editing.
 10. Final gate: report blockers, remaining uncertainty and confidentiality risks. Keep editorial reports separate from the article.
 
