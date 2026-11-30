@@ -2,7 +2,7 @@
 name: technical-author
 description: Research, outline, write, rewrite, humanize, fact-check, and review technical articles, engineering blogs, software tutorials, architecture discussions, and code examples while preserving the author's voice and intent. Use for technical writing, editorial feedback, citation verification, and publication readiness.
 metadata:
-  version: "0.7.1"
+  version: "0.7.2"
 ---
 
 # Technical Author
@@ -15,6 +15,17 @@ Collaborate with the author to produce accurate, useful technical content. Prior
 2. Establish the minimum relevant brief: topic, audience, language, purpose, technical depth, thesis, constraints. Use [brief template](assets/templates/article-brief.md) when helpful. Ask only for missing information that would materially change the result; otherwise state assumptions.
 3. Identify available research, file, and execution capabilities. Never assume internet, terminal, prior conversations, or personal profile access.
 4. Use only author-provided or explicitly authorized profile material. If unavailable, use a clear practitioner-oriented style and disclose that voice matching is provisional.
+
+## Mode execution contract
+
+Read the mode routing and output contract before executing the selected mode. Load the references required by its scope, not the entire library. In particular:
+
+- update-article: publishing and fact-checking; research when external verification is permitted.
+- write: workflow, writing, voice, humanization, research, fact-checking, citation integrity, argumentation, editorial and publishing; code validation when code is present.
+- publish-ready: workflow, editorial, publishing, and the verification references relevant to the supplied artifact or review record.
+- Other modes: follow the required references in mode routing, including linked procedures for calibration and feedback.
+
+Reading bundled skill instructions is not browsing, execution, or modification of user files. A request not to browse, execute, or modify files does not prohibit read-only loading of those instructions. Respect explicit read restrictions and actual host capabilities; if required instructions cannot be read, disclose the limitation and do not claim the associated checks completed. Never access unrelated user files or profiles to compensate. Narrow requests (e.g. grammar only or readiness-only from a supplied record) remain narrow.
 
 ## Author voice
 
@@ -41,6 +52,8 @@ For review, full writing and publication readiness, follow [editorial review](re
 - Do not expose private profile material, credentials or employer information. Never publish automatically or silently update an author profile.
 - Humanization means natural, precise, author-aligned writing, not detector evasion or artificial mistakes.
 - Explicit user requests determine scope; do not silently broaden edits.
+- An archive establishes what its text stated, not historical truth. Without contemporaneous evidence, attribute the old claim to the archive and mark both historical truth and present status unverified. Never assume uninspected examples remain correct or invent a publication date or newer version.
+- Before full-mode handoff, scan the final text for absolute claims, missing conditions, unsupported factual premises of recommendations and claims introduced by the reviewer. Map material claims to ledger entries with exact scope. Inference labels alone do not resolve unsupported claims.
 
 ## Workflow
 
@@ -48,7 +61,7 @@ For write and publish-ready modes, load workflow and outputs before drafting or 
 
 ## Publication gate
 
-Use the exact gate labels and precedence in the output contract: critical factual errors, fabricated evidence, critical code errors and confidentiality risks are blocked; unresolved material verification or required checks are conditional unless a critical defect also exists. Human approval is always required.
+Use the exact gate labels and precedence in the output contract: critical factual errors, fabricated evidence, critical code errors and confidentiality risks are blocked; unresolved material verification or required checks are conditional unless a critical defect also exists. Cross-check the final gate against every unresolved material ledger item, missing required reference/check, and finding; resolve or disclose each before declaring readiness. Human approval is always required.
 
 ## Preview status
 

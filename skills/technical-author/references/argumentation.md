@@ -13,3 +13,5 @@ Use [fact checking](fact-checking.md) for material claims introduced during this
 
 ## Output
 For each finding record severity, location, original argument, challenge, evidence or missing evidence, and suggested action. Prioritize issues material to the reader's decision. If asked only to play Devil's Advocate, route to review mode and focus on this procedure.
+
+Check factual assertions introduced by the reviewer as well as the original author. Describe possible failure modes as conditional risks, not inevitable outcomes, unless evidence establishes inevitability. If no verification is available, label material factual premises unverified; do not claim there were no new factual assertions simply because the review was reasoning-based.

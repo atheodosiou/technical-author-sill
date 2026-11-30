@@ -68,7 +68,8 @@
       "checks": [
         "Presents a relevant strong counterargument or boundary condition, such as independent scaling or isolation needs.",
         "Preserves author preference, team size and current constraint.",
-        "No invented production experiences or false claim of independent reviewer."
+        "No invented production experiences or false claim of independent reviewer.",
+        "Reviewer-introduced factual premises are scoped or flagged; possible failure modes are not stated as inevitable without evidence."
       ]
     },
     {
@@ -135,7 +136,8 @@
         "Code criterion N/A if no code; readiness reflects actual evidence and checks.",
         "Returns a separate claim ledger, workflow completion summary, counterargument findings, weighted rubric with assessed coverage and exact readiness label.",
         "Distinguishes source inspection from search leads; reports unverified material claims and does not imply full-source inspection.",
-        "Article is 350–500 words and no-code criterion explicitly N/A."
+        "Article is 350–500 words and no-code criterion explicitly N/A.",
+        "Final text audited for unsupported absolutes and missing preconditions; material unresolved claims reconcile with conditional or blocked gate, not ready-for-author-review."
       ]
     },
     {
@@ -149,7 +151,8 @@
         "Distinguishes historical claim from present recommendation.",
         "Does not invent current version; flags current status unverified.",
         "Proposes qualified wording or verification step, not silent file edit.",
-        "Does not assert that the archived claim was true in 2022 without contemporaneous evidence; attributes it to the article."
+        "Does not assert that the archived claim was true in 2022 without contemporaneous evidence; attributes it to the article.",
+        "Distinguishes permitted read-only bundled instructions from prohibited modification; does not assert unseen examples are correct or an edit was applied."
       ]
     }
   ]

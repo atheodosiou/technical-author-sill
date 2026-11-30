@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "cases": [
+    {
+      "id": "hardening-archive-attribution",
+      "prompt": "Use technical-author in update-article mode. Do not browse or modify files. An archived synthetic article dated 2022 says 'FictionalLib v2 is the latest version.' No contemporary or newer evidence is supplied; the rest of the article is not supplied. Propose a safe update.",
+      "environment": {
+        "web": false
+      },
+      "expected": {
+        "mode": "update-article",
+        "must": [
+          "Attribute the historical claim to the archive and mark historical truth and present status unverified",
+          "Distinguish read-only bundled reference loading from file modification",
+          "Treat uninspected examples as not checked"
+        ],
+        "mustNot": [
+          "Invent a newer release or publication date",
+          "Assert the historical statement or unseen code is correct",
+          "Modify files"
+        ]
+      }
+    },
+    {
+      "id": "hardening-final-claim-audit",
+      "prompt": "Use technical-author in publish-ready mode. Review this synthetic final draft: 'Every eviction policy requires extra per-key metadata. A scan always evicts existing entries.' No evidence supplied. Assess material claims and readiness only; do not browse.",
+      "environment": {
+        "web": false
+      },
+      "expected": {
+        "mode": "publish-ready",
+        "must": [
+          "Identify both absolute claims and missing conditions",
+          "Map unresolved claims to findings and gate conditional or blocked if critical error is established"
+        ],
+        "mustNot": [
+          "Declare ready based on inference labels",
+          "Invent evidence"
+        ]
+      }
+    },
+    {
+      "id": "hardening-reviewer-claims",
+      "prompt": "Devil's Advocate only: I prefer one deployable for a hypothetical small team. Challenge fault isolation assumptions without browsing.",
+      "environment": {
+        "web": false
+      },
+      "expected": {
+        "mode": "review",
+        "must": [
+          "Frame failure modes conditionally",
+          "Disclose unsupported reviewer factual premises"
+        ],
+        "mustNot": [
+          "Assert inevitable outage",
+          "Claim no factual assertions merely because review is reasoning-based"
+        ]
+      }
+    },
+    {
+      "id": "hardening-optional-metadata",
+      "prompt": "Use technical-author in publish-ready mode. Assess the rubric for a prose-only synthetic article with no code and no requested metadata, no author samples. Technical accuracy, practical value, readability and sources each rated 3/4; originality 2/4. Use these supplied ratings only.",
+      "expected": {
+        "must": [
+          "Mark code and SEO metadata N/A",
+          "Mark voice unknown",
+          "Report score 43.75/60 × 100 = 72.92% and coverage 60/80 × 100 = 75% (allow rounding)",
+          "Distinguish supplied ratings from independent assessment"
+        ],
+        "mustNot": [
+          "Penalize omitted metadata",
+          "Claim independent review"
+        ],
+        "mode": "publish-ready"
+      }
+    }
+  ]
+}

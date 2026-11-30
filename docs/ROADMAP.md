@@ -13,6 +13,7 @@
 | M7.1 User acceptance testing | Initial targeted synthetic suite | Initial responses reviewed; unresolved issues recorded privately |
 | M7.2 UAT hardening | Preview 0.7.1 instructions, regression fixtures and protocol | Reviewed fix PR; structural checks pass |
 | M7.3 Regression | Fresh-session targeted suite and affected broader fixtures | All targeted cases pass with recorded metadata, discovery and environment evidence |
+| M7.3a Focused hardening | Preview 0.7.2: reference loading, historical attribution, final claim and gate reconciliation | Reviewed fix PR; targeted retests; full acceptance evidence still required |
 | M7.4 Author pilot | Private holdout and controlled profile/no-profile comparison | Author-approved profile and documented judgments |
 | M7.5 Cross-agent testing | Repeat on each advertised host | Recorded host-specific results and scoped compatibility claims |
 | M8 Stable release | README, examples, license, changelog, contributions and security docs | Reviewed tagged v1.0.0 release with known limitations |
