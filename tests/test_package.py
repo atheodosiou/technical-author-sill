@@ -23,7 +23,8 @@ class PackageTests(unittest.TestCase):
             a, b = root / "a.zip", root / "b.zip"
             self.assertEqual(build(source, a), build(source, b))
             with ZipFile(a) as archive:
-                self.assertEqual(set(archive.namelist()), {"technical-author/" + n for n in FILES})
+                self.assertEqual(set(archive.namelist()), {"technical-author/" + n for n in (*FILES, "LICENSE")})
+                self.assertEqual(archive.read("technical-author/LICENSE"), (Path(__file__).resolve().parents[1] / "LICENSE").read_bytes())
 
     def test_missing_entry(self):
         with tempfile.TemporaryDirectory() as d:
@@ -32,6 +33,14 @@ class PackageTests(unittest.TestCase):
             (source / "SKILL.md").unlink()
             with self.assertRaises(ValueError):
                 build(source, root / "a.zip")
+            self.assertFalse((root / "a.zip").exists())
+
+    def test_missing_license(self):
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            source = self.fixture(root)
+            with self.assertRaises(ValueError):
+                build(source, root / "a.zip", license_path=root / "LICENSE")
             self.assertFalse((root / "a.zip").exists())
 
     def test_no_overwrite(self):

@@ -3,6 +3,10 @@
 This records development checkpoints, not published releases or Git tags.
 
 ## Unreleased
+- Distribution readiness: portable plugin manifest, local Claude marketplace catalog,
+  MIT license, contribution/issue templates and offline distribution/package checks.
+- Both preview archives include the MIT notice; the plugin archive reuses the
+  unchanged canonical skill. Preview remains 0.7.2 and release hold remains active.
 - Controlled private author pilot and comparison against a baseline.
 - Complete targeted UAT evidence and host-specific compatibility evaluation.
 - Stable distribution remains subject to maintainer approval and the release gate.

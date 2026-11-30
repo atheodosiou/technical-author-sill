@@ -23,6 +23,7 @@ An agent-agnostic skill for software engineers, technical leads, architects, dev
 - [Features](#features)
 - [Quick start](#quick-start)
 - [Installation](#installation)
+- [Distribution readiness](docs/DISTRIBUTION.md)
 - [Usage](#usage)
 - [Personalize your author voice](#personalize-your-author-voice)
 - [Editorial workflow](#editorial-workflow)
@@ -127,6 +128,7 @@ For Codex or Cursor, substitute the corresponding destination. Open a new agent 
 
 ```bash
 python tools/validation.py all
+python tools/distribution.py validate
 python -m unittest discover -s tests -v
 python tools/package_skill.py
 python -m zipfile -l dist/technical-author-preview.zip
@@ -339,13 +341,13 @@ The last command requires a real evaluation results file; it does not invoke AI 
 | Check | Current scope |
 |---|---|
 | Structural validation | Current frontmatter convention, relative Markdown links and dataset structure. |
-| Unit tests | 27 test definitions covering validation, extraction, evaluation, packaging and UAT recordkeeping. |
+| Unit tests | Validation, extraction, evaluation, packaging, distribution metadata and UAT recordkeeping; see the current CI run for counts and skips. |
 | Citation check | Optional explicit markers such as `[cite:S1]` and `[source:S1]: URL`; not semantic verification. |
 | Code extraction | Fenced Markdown code snippets; never executes them. |
 | Behavioral evaluation | 63 broader synthetic fixture definitions; separate 13-case targeted UAT suite. Preliminary Claude Code runs reviewed; full acceptance pending. |
-| Packaging | Allowlisted local ZIP and archive inspection. |
+| Packaging | Allowlisted standalone and plugin preview ZIPs, MIT notice inclusion and canonical file parity. |
 
-GitHub Actions runs structural checks, unit tests and local package generation. CI success does not establish agent compatibility or article quality. See [testing protocol](docs/TESTING.md) for the result format and compatibility matrix.
+GitHub Actions runs structural and distribution profile checks, unit tests and local package generation. CI success does not establish agent compatibility or article quality. See [testing protocol](docs/TESTING.md) for the result format and compatibility matrix, and [distribution readiness](docs/DISTRIBUTION.md) for verified formats, archive layouts and deferred submission decisions.
 
 ### Development and testing status
 
@@ -363,8 +365,11 @@ technical-author-skill/
 ├── tests/                    # Deterministic unit tests
 ├── evals/                    # Behavioral evaluation fixtures
 ├── docs/                     # Architecture, requirements and guides
-├── .claude-plugin/            # Local plugin manifest
+├── plugin.json               # Portable plugin metadata
+├── .claude-plugin/           # Claude manifest and local catalog
 ├── .github/workflows/         # Validation CI
+├── LICENSE                   # MIT notice, included in preview ZIPs
+├── CONTRIBUTING.md
 └── SECURITY.md
 ```
 
@@ -399,4 +404,4 @@ See [requirements](docs/REQUIREMENTS.md), [architecture](docs/ARCHITECTURE.md), 
 
 Reproducible issues and suggestions are welcome through GitHub issues. Include the skill commit, agent/model version, a minimal synthetic prompt, expected behavior and actual behavior. Do not include private drafts, credentials or sensitive profiles.
 
-The license decision is pending. No open-source license grant is claimed until an explicit license is added. Do not redistribute the project on the assumption that public source visibility grants redistribution rights.
+Licensed under [MIT](LICENSE). See [contribution guidance](CONTRIBUTING.md) for focused changes and synthetic bug reports. The project's [release hold](docs/RELEASE-GATE.md) remains active; adding a license does not authorize a maintainer release or marketplace submission.
