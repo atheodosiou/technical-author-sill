@@ -1,6 +1,6 @@
 # Local preview installation (not released)
 
-No marketplace installation, remote publication or release is required. Use a reviewed checkout of the preview branch or main after merge. The repository itself is public; do not commit personal material. All agent runtime tests are pending.
+No marketplace installation, remote publication or release is required. Use a reviewed checkout of the preview branch or main after merge. The repository itself is public; do not commit personal material. Preliminary Claude Code installation and manual runtime reviews have been reported by the maintainer; exact installed commit, discovery logs and session isolation evidence remain incomplete. Other host runtime tests are pending. See [validation status](VALIDATION-STATUS.md).
 
 ## Build and inspect
 From repository root, with Python 3.10+:
