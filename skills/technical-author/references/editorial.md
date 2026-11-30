@@ -42,3 +42,8 @@ Mark a criterion N/A only when genuinely inapplicable (e.g. no code). Mark unkno
 Apply blocked before conditional, then draft/readiness as appropriate. A targeted edit is not a full publication review. A high score cannot establish readiness; optional SEO or lack of private voice samples need not block an otherwise sound article unless necessary to the agreed brief. Human approval is always required. Never claim publication occurred.
 
 Use the [editorial report](../assets/templates/editorial-report.md) and [publishing checklist](../assets/templates/publishing-checklist.md).
+
+## Gate reconciliation and measurement discipline
+Before declaring ready-for-author-review, reconcile every material partially-verified, unverified or contradicted claim against its final wording, evidence and findings. An inference or hypothetical label does not excuse a material unsupported factual premise. Record the disposition (corrected and rechecked, removed, nonmaterial with rationale, or unresolved). An unresolved material item makes the gate at least conditional; an unresolved critical issue makes it blocked. Do not elevate readiness because a checklist is populated or a score is high.
+
+For prose-only requests with no publishing metadata requirement, mark SEO and metadata N/A unless a relevant assessment is explicitly within scope; do not penalize absent optional tags. Show assessed numerator, denominator and applicable weight, and round only final results. Do not claim exact word counts or other measurements without actually counting; state method or label estimates. Keep observations scoped to evidence (e.g. no humor observed in two samples, not an author trait).
