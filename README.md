@@ -2,6 +2,8 @@
 
 **Your voice. Verified evidence. Better technical writing.**
 
+**Website and docs:** [atheodosiou.github.io/technical-author-skill](https://atheodosiou.github.io/technical-author-skill/) · [Install](https://atheodosiou.github.io/technical-author-skill/#install) · [Documentation](https://atheodosiou.github.io/technical-author-skill/docs/)
+
 <p align="center">
   <img src="docs/social-preview.png"
        alt="Technical Author — Agent-agnostic skill for technical writing, fact-checking, code review and publication readiness"
@@ -14,6 +16,7 @@ An agent-agnostic skill for software engineers, technical leads, architects, dev
 ![Agent Skills](https://img.shields.io/badge/format-Agent%20Skills-blue)
 ![Python 3.10+ optional](https://img.shields.io/badge/Python-3.10%2B%20(optional)-blue)
 [![Validation](https://github.com/atheodosiou/technical-author-skill/actions/workflows/validate.yml/badge.svg)](https://github.com/atheodosiou/technical-author-skill/actions/workflows/validate.yml)
+[![Website](https://img.shields.io/badge/website-docs%20%26%20install-a63a22)](https://atheodosiou.github.io/technical-author-skill/#install)
 
 > **Beta 0.7.2 is available:** [download the GitHub pre-release](https://github.com/atheodosiou/technical-author-skill/releases/tag/v0.7.2). The [Real Author Pilot is completed with findings](docs/PILOT-RESULTS.md), including qualitative author preference and reported code execution. General author-effectiveness gains, formal UAT acceptance and cross-agent compatibility are not established. This is an early beta; no stable release or official directory acceptance is claimed. See the [release controls](docs/RELEASE-GATE.md).
 
@@ -59,6 +62,8 @@ The skill is Markdown-first and follows the [Agent Skills](https://agentskills.i
 These are instruction-driven capabilities, not independently guaranteed results. Their effectiveness depends on the host agent, model, tools and available evidence.
 
 ## Quick start
+
+The quickest path is the [install section of the website](https://atheodosiou.github.io/technical-author-skill/#install), which links the downloads, checksums and per-agent paths below.
 
 Download the [standalone skill ZIP](https://github.com/atheodosiou/technical-author-skill/releases/download/v0.7.2/technical-author-0.7.2-beta-skill.zip) and [SHA256SUMS](https://github.com/atheodosiou/technical-author-skill/releases/download/v0.7.2/SHA256SUMS) from the beta release. Follow the [checksum and installation guide](docs/INSTALLATION.md), then copy the extracted `technical-author/` folder, including its MIT license, into your agent's skill directory.
 
