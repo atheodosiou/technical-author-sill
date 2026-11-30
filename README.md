@@ -394,7 +394,7 @@ Technical Author is currently a development preview. The skill is designed for p
 | M7: Local distribution | Implemented; preliminary Claude Code installation reported |
 | M7.1: User acceptance testing | [Initial responses reviewed; acceptance gate pending](docs/UAT.md) |
 | M7.2–M7.3a: Hardening and regression | Preview 0.7.2; preliminary reviews complete, formal UAT pending |
-| M7.4: Real Author Pilot | Next, controlled private evaluation |
+| M7.4: Real Author Pilot | [Protocol and private worksheets prepared](docs/AUTHOR-PILOT.md); actual pilot not run |
 | M7.5: Cross-agent testing | Pending |
 | M8: Stable release | On hold pending tests and explicit approval |
 

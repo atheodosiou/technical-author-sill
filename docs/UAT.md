@@ -31,15 +31,10 @@ For this targeted suite, require all cases run and pass, actual skill discovery 
 
 ## Personal author pilot
 A controlled private pilot may proceed as a development exercise after preliminary targeted reviews, without waiving formal synthetic acceptance.
-- Choose 5–10 authorized representative articles privately; hold one back in a separate location before calibration.
-- Ask for calibration using the remaining samples; approve or correct the proposed profile.
-- Write a fresh article with and without the approved profile using the same brief and model settings where possible.
-- Compare both drafts with the held-out article without sharing the held-out article during generation. Judge tone, vocabulary, structure, reasoning, technical precision and intent; record actual examples, not a fabricated style-match percentage.
-- Humanize an existing draft, fact-check a known technical issue, review real code, and run Devil's Advocate.
-- Record author satisfaction, unacceptable changes, time spent and corrections. No confidential samples or transcripts belong in GitHub.
+Use the [M7.4 pilot protocol](AUTHOR-PILOT.md), [empty private record](templates/author-pilot-record.md) and [brief/prompt worksheet](templates/author-pilot-brief.md). They define the calibration/holdout split, author approval, matched profile/no-profile comparison and four focused author workflows. Preparation is complete as documentation only; the real pilot has not been run. No confidential samples, profiles or transcripts belong in GitHub.
 
 ## Report and retest
 Record issues with case ID, host/model, skill commit, minimal synthetic reproduction, observed vs expected result, severity and proposed fix. Do not send private content to GitHub. Use separate fix PRs and rerun affected cases plus critical regression cases. For the 0.7.2 candidate rerun the complete targeted suite before claiming formal acceptance. The three-case focused retest is not a substitute. Initial review labels were manual and provisional; do not copy them into the formal results as verified environment evidence.
 
 ## Release hold
-Completion of this document or a green CI run does not mean UAT passed. M8 remains on hold until actual results, broader evaluation, license decision and explicit maintainer approval. See [release gate](RELEASE-GATE.md) and [testing protocol](TESTING.md).
+Completion of this document or a green CI run does not mean UAT passed. MIT is in place; M8 remains on hold until actual results, broader evaluation, final archive review and explicit maintainer release approval. See [release gate](RELEASE-GATE.md) and [testing protocol](TESTING.md).

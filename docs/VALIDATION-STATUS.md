@@ -28,7 +28,7 @@ No new critical findings were identified in these manual focused reviews. This d
 
 - Record exact installed skill commit, host/model/version, actual discovery, unique session isolation evidence and applicable enforced tool restrictions.
 - Repeat all 13 targeted cases on the current revision; resolve failed checks and preserve private result records. Broader behavioral evaluation remains incomplete.
-- Conduct a controlled private author pilot with held-out samples and comparable baseline drafts; assess usefulness, corrections, accuracy and voice without claiming a measured improvement before evaluation.
+- Run the [prepared M7.4 private author pilot](AUTHOR-PILOT.md) with held-out samples and comparable baseline drafts. The protocol and empty worksheets are prepared; no new calibration, author approval or real comparison results are claimed. Assess usefulness, corrections, accuracy and voice without claiming a measured improvement before evaluation.
 - Test Codex, Cursor and other advertised hosts separately. No host runtime compatibility is certified.
 - Complete release criteria, final archive inspection and explicit maintainer release approval. MIT has been approved and is included in local preview packages; see [distribution readiness](DISTRIBUTION.md). This adds no host/runtime evidence.
 

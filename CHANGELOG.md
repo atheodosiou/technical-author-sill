@@ -3,6 +3,8 @@
 This records development checkpoints, not published releases or Git tags.
 
 ## Unreleased
+- Prepare the M7.4 Real Author Pilot protocol, private record and matched-brief
+  worksheets; actual calibration and pilot evaluation remain not run.
 - Distribution readiness: portable plugin manifest, local Claude marketplace catalog,
   MIT license, contribution/issue templates and offline distribution/package checks.
 - Both preview archives include the MIT notice; the plugin archive reuses the
