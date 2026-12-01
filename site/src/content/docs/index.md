@@ -15,7 +15,7 @@ A generic writing assistant can produce fluent prose. Fluency alone does not est
 - challenge assumptions;
 - improve the writing **without inventing personal experience**.
 
-> **Early beta 0.7.2.** A GitHub pre-release is available. Formal acceptance testing and cross-agent runtime compatibility are not established. No stable release or official directory acceptance is claimed.
+> **Early beta {{version}}.** A GitHub pre-release is available, the skill is listed on skills.sh, and the plugin has been submitted to the Claude Directory, where it is still in review. Formal acceptance testing and cross-agent runtime compatibility are not established. No stable release or directory acceptance is claimed.
 
 ## How it is built
 
@@ -32,7 +32,7 @@ skills/technical-author/
 
 ## Quick start
 
-1. Download the standalone skill ZIP and `SHA256SUMS` from the [0.7.2 release](https://github.com/atheodosiou/technical-author-skill/releases/tag/v0.7.2) and verify the checksum.
+1. Download the standalone skill ZIP and `SHA256SUMS` from the [{{version}} release](https://github.com/atheodosiou/technical-author-skill/releases/tag/{{tag}}) and verify the checksum.
 2. Copy the extracted `technical-author/` folder into your agent's skill directory, for example `.claude/skills/technical-author` in a disposable test project.
 3. Start a fresh session and run the smoke test:
 

@@ -68,4 +68,4 @@ Findings carry a severity (critical, major or minor), location, reason and propo
 
 Precedence: **blocked** first (critical factual errors, fabricated evidence, critical code errors, confidentiality risks), then **conditional** (unresolved material verification or required checks), then draft or ready-for-author-review. The final gate is cross-checked against every unresolved ledger item, missing check and finding. Human approval is always required.
 
-See the [verification report template](https://github.com/atheodosiou/technical-author-skill/blob/v0.7.2/skills/technical-author/assets/templates/verification-report.md) and the [editorial reference](https://github.com/atheodosiou/technical-author-skill/blob/v0.7.2/skills/technical-author/references/editorial.md).
+See the [verification report template](https://github.com/atheodosiou/technical-author-skill/blob/{{tag}}/skills/technical-author/assets/templates/verification-report.md) and the [editorial reference](https://github.com/atheodosiou/technical-author-skill/blob/{{tag}}/skills/technical-author/references/editorial.md).

@@ -19,13 +19,23 @@ into passed checks. Formal targeted UAT and cross-agent runtime compatibility
 remain unestablished. The pilot is closed with findings; no new pilot or article
 correction cycle is requested by this publication record.
 
+## Claude Directory submission: in review
+
+The maintainer submitted the plugin to the Claude Directory from the separate
+`directory/claude-0.7.2` bundle branch: the unchanged 0.7.2 canonical skill with a
+directory README, icon and [privacy notice](https://github.com/atheodosiou/technical-author-skill/blob/directory/claude-0.7.2/PRIVACY.md).
+As of **2026-12-01** the submission is **in review**. No directory acceptance is
+claimed. That branch is not meant to be merged into `main`, and it must be kept
+while the submitted privacy-policy URL points to it.
+
 ## Approval still required for other publication
 
 The exception covers this GitHub beta only. Further tags/releases, stable-release
 claims, registry uploads, official marketplace listings/submissions and publishing
 automation require separate explicit maintainer authorization. Ordinary development
-PRs do not provide it. No directory acceptance is claimed and no publishing
-workflow is installed.
+PRs do not provide it. No directory acceptance is claimed. The only deployment
+workflow publishes the project website to GitHub Pages; it does not publish the
+skill or create releases.
 
 Before a future release decision:
 

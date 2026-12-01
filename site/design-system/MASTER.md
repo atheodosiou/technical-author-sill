@@ -29,7 +29,8 @@ Flat, no glassmorphism, no gradients, no emoji icons (inline SVG only).
 |---|---|---|---|---|
 | `--bg` | `#F4EFE6` | `#151417` | Page | — |
 | `--surface` | `#FFFDF8` | `#1F1D22` | Cards, "paper" | — |
-| `--code-bg` | `#ECE5D8` | `#29262C` | Code, chips | — |
+| `--code-bg` | `#ECE5D8` | `#29262C` | Inline code, chips, bars | — |
+| `--pre-bg` | `#FAF7F1` | `#29262C` | Code blocks (keeps high-contrast Shiki comments ≥ 4.7:1) | — |
 | `--ink` | `#1C1B1F` | `#EEE8DD` | Body, headings | 12.2:1 |
 | `--muted` | `#55524D` | `#B5AEA3` | Secondary text | 6.2:1 |
 | `--accent` | `#A63A22` | `#F08A6C` | Links, edits, CTA | 5.2:1 |

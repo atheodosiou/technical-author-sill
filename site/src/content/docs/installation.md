@@ -1,6 +1,6 @@
 ---
 title: Installation
-description: Install the 0.7.2 beta with skills.sh, as a checksummed standalone skill, or as a Claude Code plugin.
+description: Install the beta with skills.sh, as a checksummed standalone skill, or as a Claude Code plugin.
 order: 2
 section: Start
 ---
@@ -15,7 +15,7 @@ The skill is listed on [skills.sh](https://www.skills.sh/atheodosiou/technical-a
 npx skills add https://github.com/atheodosiou/technical-author-skill --skill technical-author
 ```
 
-- The CLI fetches the skill from the GitHub repository, not from the v0.7.2 release ZIP, so it is **not** pinned to the release tag or covered by `SHA256SUMS`. Use the standalone ZIP below for the exact checksummed release.
+- The CLI fetches the skill from the GitHub repository, not from the {{tag}} release ZIP, so it is **not** pinned to the release tag or covered by `SHA256SUMS`. Use the standalone ZIP below for the exact checksummed release.
 - skills.sh is a third-party directory. Its [documentation](https://skills.sh/docs) describes installation telemetry used for rankings. It is not an official Anthropic, OpenAI or Cursor directory listing.
 - This is a documented install path, not a new runtime-compatibility result.
 
@@ -30,9 +30,9 @@ npx skills add https://github.com/atheodosiou/technical-author-skill --skill tec
 
 | Asset | Use |
 |---|---|
-| [Standalone ZIP](https://github.com/atheodosiou/technical-author-skill/releases/download/v0.7.2/technical-author-0.7.2-beta-skill.zip) | Extract `technical-author/` and copy the whole folder into a supported skill location. |
-| [Portable/Claude plugin ZIP](https://github.com/atheodosiou/technical-author-skill/releases/download/v0.7.2/technical-author-0.7.2-beta-plugin.zip) | Extract `technical-author/`; this is the plugin root, containing `plugin.json` and `skills/`. |
-| [SHA256SUMS](https://github.com/atheodosiou/technical-author-skill/releases/download/v0.7.2/SHA256SUMS) | Checksums for both ZIPs. |
+| [Standalone ZIP](https://github.com/atheodosiou/technical-author-skill/releases/download/{{tag}}/technical-author-{{version}}-beta-skill.zip) | Extract `technical-author/` and copy the whole folder into a supported skill location. |
+| [Portable/Claude plugin ZIP](https://github.com/atheodosiou/technical-author-skill/releases/download/{{tag}}/technical-author-{{version}}-beta-plugin.zip) | Extract `technical-author/`; this is the plugin root, containing `plugin.json` and `skills/`. |
+| [SHA256SUMS](https://github.com/atheodosiou/technical-author-skill/releases/download/{{tag}}/SHA256SUMS) | Checksums for both ZIPs. |
 
 The standalone package has `SKILL.md` directly inside `technical-author/`. The plugin package has it at `technical-author/skills/technical-author/SKILL.md`. Both archives include the MIT notice and the same canonical skill bytes.
 
@@ -72,7 +72,7 @@ Copy the complete folder into an **empty** destination. From a source checkout, 
 | OpenAI Codex | `.agents/skills/technical-author` | `~/.agents/skills/technical-author` | Not tested |
 | Cursor | `.cursor/skills/technical-author` | `~/.cursor/skills/technical-author` | Not tested |
 
-Prefer project-local scope and a disposable project for initial tests. Host versions and discovery rules may vary.
+Paths are relative to the intended project or your user home directory (on Windows, `~` is the user home). Prefer project-local scope and a disposable project for initial tests. Host versions and discovery rules may vary.
 
 ### macOS / Linux
 
@@ -110,7 +110,7 @@ claude --plugin-dir /absolute/path/to/technical-author
 Alternatively, use the custom catalog hosted in the repository, pinned to the release tag:
 
 ```text
-/plugin marketplace add atheodosiou/technical-author-skill#v0.7.2
+/plugin marketplace add atheodosiou/technical-author-skill#{{tag}}
 /plugin install technical-author@technical-author-marketplace
 ```
 
@@ -119,7 +119,7 @@ This catalog is hosted in the project repository; it is **not** an Anthropic off
 ## From source
 
 ```bash
-git clone --branch v0.7.2 https://github.com/atheodosiou/technical-author-skill.git
+git clone --branch {{tag}} https://github.com/atheodosiou/technical-author-skill.git
 cd technical-author-skill
 ```
 
@@ -133,7 +133,7 @@ python tools/package_skill.py
 python -m zipfile -l dist/technical-author-preview.zip
 ```
 
-The packager uses an explicit allowlist, refuses to overwrite an existing archive and prints a SHA-256 checksum. It does not publish or upload anything.
+The archive contains a single `technical-author/` directory, including `LICENSE`; extract and inspect it before copying it into a skill folder. The packager uses an explicit allowlist, refuses to overwrite an existing archive (pass a new `--output` path to build another) and prints a SHA-256 checksum. It does not publish or upload anything.
 
 ## Smoke test
 

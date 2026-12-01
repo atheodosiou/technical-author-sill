@@ -34,4 +34,4 @@ Review staged files and package contents before sharing. The packager's allowlis
 
 The Real Author Pilot assessed privacy and scope enforcement as **partial, with known findings**. No general safety, privacy-compliance or factual-accuracy guarantee is made.
 
-Report vulnerabilities according to the [security policy](https://github.com/atheodosiou/technical-author-skill/blob/v0.7.2/SECURITY.md).
+Report vulnerabilities according to the [security policy](https://github.com/atheodosiou/technical-author-skill/blob/{{tag}}/SECURITY.md).

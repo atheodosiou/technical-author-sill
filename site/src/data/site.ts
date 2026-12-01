@@ -1,4 +1,6 @@
-export const VERSION = '0.7.2';
+// Version comes from skills/technical-author/SKILL.md, read in astro.config.mjs (see site/version.mjs).
+declare const __SKILL_VERSION__: string;
+export const VERSION: string = __SKILL_VERSION__;
 export const TAG = `v${VERSION}`;
 export const AUTHOR = { name: 'Anastasios Theodosiou', url: 'https://anastasios.theodosiou.me' } as const;
 export const REPO ='https://github.com/atheodosiou/technical-author-skill';

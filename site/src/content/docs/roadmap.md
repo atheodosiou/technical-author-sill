@@ -7,6 +7,16 @@ section: Project
 
 Technical Author is an early beta. The skill is designed for portability, but no host runtime compatibility is certified.
 
+## Distribution
+
+| Channel | Status |
+|---|---|
+| GitHub release | 0.7.2 beta pre-release published with standalone and plugin ZIPs and `SHA256SUMS`. |
+| skills.sh | [Listed](https://www.skills.sh/atheodosiou/technical-author-skill/technical-author); installs from the repository. |
+| Claude Code custom catalog | Hosted in this repository; not an official directory. |
+| Claude Directory | Submitted by the maintainer; **in review**. No acceptance is claimed. |
+| OpenAI, Cursor and other directories | Not submitted. |
+
 ## Milestones
 
 | Milestone | Status |
@@ -54,8 +64,8 @@ The supplied execution report described 4/4 compiled Angular examples, 31/31 pas
 - Behavioral fixtures require real responses and human review.
 - Codex, Cursor and other hosts have not been tested.
 
-Read the full [pilot results](https://github.com/atheodosiou/technical-author-skill/blob/v0.7.2/docs/PILOT-RESULTS.md), [roadmap](https://github.com/atheodosiou/technical-author-skill/blob/v0.7.2/docs/ROADMAP.md) and [release controls](https://github.com/atheodosiou/technical-author-skill/blob/v0.7.2/docs/RELEASE-GATE.md).
+Read the full [pilot results](https://github.com/atheodosiou/technical-author-skill/blob/{{tag}}/docs/PILOT-RESULTS.md), [roadmap](https://github.com/atheodosiou/technical-author-skill/blob/{{tag}}/docs/ROADMAP.md) and [release controls](https://github.com/atheodosiou/technical-author-skill/blob/{{tag}}/docs/RELEASE-GATE.md).
 
 ## Contributing
 
-Focused changes and synthetic bug reports are welcome. See the [contribution guide](https://github.com/atheodosiou/technical-author-skill/blob/v0.7.2/CONTRIBUTING.md). Licensed under MIT.
+Focused changes and synthetic bug reports are welcome. See the [contribution guide](https://github.com/atheodosiou/technical-author-skill/blob/{{tag}}/CONTRIBUTING.md). Licensed under MIT.
