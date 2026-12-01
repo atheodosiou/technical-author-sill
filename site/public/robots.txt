@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://atheodosiou.github.io/technical-author-skill/sitemap-index.xml

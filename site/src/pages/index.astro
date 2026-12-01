@@ -55,6 +55,10 @@ const faqs = [
     a: `It follows the open <a href="https://agentskills.io/specification" rel="noopener">Agent Skills</a> format, so any compatible host can read it. Claude Code has had preliminary manual testing. Codex and Cursor install paths are documented but <strong>not tested</strong>. Cross-agent compatibility is not certified.`,
   },
   {
+    q: 'Where is it listed?',
+    a: `Releases are on <a href="${RELEASE}" rel="noopener">GitHub</a>, and the skill is listed on <a href="${SKILLS_SH}" rel="noopener">skills.sh</a>. The plugin has been submitted to the Claude Directory and is still in review; no acceptance is claimed.`,
+  },
+  {
     q: 'Does it fine-tune a model on my writing?',
     a: 'No. Calibration is instruction-based personalization: the agent analyzes samples you explicitly authorize and proposes a profile you approve. Without representative samples, voice matching stays provisional.',
   },
@@ -187,7 +191,7 @@ const faqs = [
             aria-labelledby={`tab-ex-${ex.mode}-${i}`}
             hidden={i !== 0}
           >
-            <div class="codeblock"><pre><code>{ex.prompt}</code></pre></div>
+            <div class="codeblock"><pre tabindex="0"><code>{ex.prompt}</code></pre></div>
             <p class="returns"><span class="returns-label">Returns</span> {ex.returns}</p>
           </div>
         ))}
@@ -289,6 +293,36 @@ const faqs = [
     </div>
   </section>
 
+  <!-- EXAMPLE OUTPUT -->
+  <section class="section" id="example" aria-labelledby="example-title">
+    <div class="container">
+      <p class="eyebrow">See the output</p>
+      <h2 id="example-title">What a fact-check returns.</h2>
+      <p class="section-lede">
+        An illustrative, hand-written example of the report format. The library <code>acme-cache</code> and its sources are
+        fictional; this is not a recorded agent run.
+      </p>
+      <div class="example-grid">
+        <figure class="card example-draft">
+          <figcaption class="example-label">Draft</figcaption>
+          <p>acme-cache <mark>guarantees</mark> constant memory use. Since version 2.0 it accepts JSON configuration, and it is <mark>the fastest</mark> cache for Node.js.</p>
+          <pre tabindex="0"><code>const first = cache.entries()[1];</code></pre>
+        </figure>
+        <figure class="card example-report">
+          <figcaption class="example-label">Report</figcaption>
+          <ul class="ledger">
+            <li><span class="chip" data-tone="bad"><span aria-hidden="true">✗</span>contradicted</span><span><strong>C1</strong> "guarantees constant memory": the 2.1 docs describe memory that grows up to a configurable limit.</span></li>
+            <li><span class="chip" data-tone="warn"><span aria-hidden="true">◐</span>partially-verified</span><span><strong>C2</strong> JSON since 2.0 is confirmed; YAML is also accepted.</span></li>
+            <li><span class="chip" data-tone="muted"><span aria-hidden="true">?</span>unverified</span><span><strong>C3</strong> "the fastest": no benchmark was supplied or inspected.</span></li>
+            <li><span class="chip" data-tone="bad"><span aria-hidden="true">✗</span>static-only · fail</span><span><strong>K1</strong> index <code>[1]</code> returns the second entry; not executed.</span></li>
+          </ul>
+          <p class="gate-line">Gate: <code>blocked</code> <span class="fine">(critical factual error in C1)</span></p>
+        </figure>
+      </div>
+      <p><a href={url('docs/example-output/')}>Full example with sources, code record and findings <span aria-hidden="true">→</span></a></p>
+    </div>
+  </section>
+
   <!-- PILOT -->
   <section class="section" id="evidence" aria-labelledby="evidence-title">
     <div class="container evidence-grid">
@@ -349,7 +383,7 @@ const faqs = [
         {installTabs.map((t, i) => (
           <div class="tabpanel" role="tabpanel" id={`panel-in-${t.id}`} aria-labelledby={`tab-in-${t.id}`} hidden={i !== 0}>
             <p>{t.intro}</p>
-            <div class="codeblock"><pre><code>{t.code}</code></pre></div>
+            <div class="codeblock"><pre tabindex="0"><code>{t.code}</code></pre></div>
           </div>
         ))}
       </div>
@@ -375,7 +409,7 @@ const faqs = [
       <div class="smoke card">
         <h3>Smoke test</h3>
         <p>Start a fresh session and try:</p>
-        <div class="codeblock"><pre><code>{`Use the technical-author skill in humanize mode.
+        <div class="codeblock"><pre tabindex="0"><code>{`Use the technical-author skill in humanize mode.
 Edit only this sentence:
 "This pattern may reduce allocations in some workloads."
 Preserve uncertainty and technical meaning.`}</code></pre></div>
@@ -572,6 +606,20 @@ Preserve uncertainty and technical meaning.`}</code></pre></div>
   .gates li:last-child { border-left-color: var(--ok); }
   .gates li:nth-child(3) { border-left-color: var(--accent); }
   .gates li span { color: var(--muted); font-size: 0.93rem; }
+
+  /* Example */
+  .example-grid { display: grid; gap: var(--s4); margin-bottom: var(--s4); }
+  @media (min-width: 900px) { .example-grid { grid-template-columns: 0.85fr 1.15fr; } }
+  .example-grid figure { margin: 0; padding: var(--s5); box-shadow: none; min-width: 0; }
+  .example-label { font: 600 0.75rem/1 var(--font-mono); text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted); margin-bottom: var(--s3); }
+  .example-draft p { font-family: var(--font-display); font-size: 1.1rem; }
+  .example-draft mark { background: none; color: var(--accent); text-decoration: underline wavy; text-underline-offset: 4px; }
+  .example-draft pre { margin: 0; padding: var(--s3) var(--s4); background: var(--code-bg); border-radius: var(--radius); overflow-x: auto; font-size: 0.88rem; }
+  .ledger { list-style: none; padding: 0; margin: 0 0 var(--s4); display: grid; gap: var(--s3); }
+  .ledger li { display: grid; gap: var(--s1); font-size: 0.93rem; }
+  @media (min-width: 520px) { .ledger li { grid-template-columns: 11.5rem 1fr; gap: var(--s3); align-items: start; } }
+  .ledger .chip { justify-self: start; }
+  .gate-line { margin: 0; border-top: 1px dashed var(--line); padding-top: var(--s3); }
 
   /* Pilot */
   .evidence-grid { display: grid; gap: var(--s6); align-items: center; }

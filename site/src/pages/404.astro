@@ -1,0 +1,26 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import { url } from '../data/site';
+---
+<Base title="Page not found · Technical Author" description="This page does not exist. Go to the Technical Author home page or documentation.">
+  <section class="nf container" aria-labelledby="nf-title">
+    <p class="eyebrow">404</p>
+    <h1 id="nf-title">This page is <del>published</del> <ins>unverified</ins>.</h1>
+    <p class="nf-lede">We could not find a source for this URL. It may have moved, or the link may be mistyped.</p>
+    <div class="nf-ctas">
+      <a class="btn btn-primary" href={url()}>Home</a>
+      <a class="btn btn-ghost" href={url('docs/')}><Icon name="book" /> Documentation</a>
+      <a class="btn btn-ghost" href={url('#install')}><Icon name="download" /> Install</a>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .nf { padding-block: var(--s9) var(--s7); max-width: 760px; }
+  .nf h1 { font-size: clamp(2.2rem, 4vw + 1rem, 3.6rem); }
+  .nf del { text-decoration-color: var(--accent); text-decoration-thickness: 3px; color: var(--muted); }
+  .nf ins { text-decoration: none; color: var(--accent); }
+  .nf-lede { color: var(--muted); font-size: 1.1rem; }
+  .nf-ctas { display: flex; flex-wrap: wrap; gap: var(--s3); margin-top: var(--s5); }
+</style>

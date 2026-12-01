@@ -103,6 +103,6 @@ Keep review notes separate from the article. Do not publish or upload it.
 
 ## Article brief
 
-For larger pieces, start from the [article brief template](https://github.com/atheodosiou/technical-author-skill/blob/v0.7.2/skills/technical-author/assets/templates/article-brief.md): topic, audience, language, purpose, technical depth, thesis and constraints. The skill asks only for missing information that would materially change the result; otherwise it states its assumptions.
+For larger pieces, start from the [article brief template](https://github.com/atheodosiou/technical-author-skill/blob/{{tag}}/skills/technical-author/assets/templates/article-brief.md): topic, audience, language, purpose, technical depth, thesis and constraints. The skill asks only for missing information that would materially change the result; otherwise it states its assumptions.
 
-The full behavior contract is in [references/modes.md](https://github.com/atheodosiou/technical-author-skill/blob/v0.7.2/skills/technical-author/references/modes.md).
+The full behavior contract is in [references/modes.md](https://github.com/atheodosiou/technical-author-skill/blob/{{tag}}/skills/technical-author/references/modes.md).

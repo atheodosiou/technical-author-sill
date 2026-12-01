@@ -51,4 +51,4 @@ These are manual qualitative labels from individual Claude Code responses, not c
 
 Reproducible issues are welcome through [GitHub issues](https://github.com/atheodosiou/technical-author-skill/issues). Include the skill commit, agent and model version, a minimal synthetic prompt, expected behavior and actual behavior. Do not include private drafts, credentials or sensitive profiles.
 
-See [validation status](https://github.com/atheodosiou/technical-author-skill/blob/v0.7.2/docs/VALIDATION-STATUS.md), the [testing protocol](https://github.com/atheodosiou/technical-author-skill/blob/v0.7.2/docs/TESTING.md) and the [UAT protocol](https://github.com/atheodosiou/technical-author-skill/blob/v0.7.2/docs/UAT.md).
+See [validation status](https://github.com/atheodosiou/technical-author-skill/blob/{{tag}}/docs/VALIDATION-STATUS.md), the [testing protocol](https://github.com/atheodosiou/technical-author-skill/blob/{{tag}}/docs/TESTING.md) and the [UAT protocol](https://github.com/atheodosiou/technical-author-skill/blob/{{tag}}/docs/UAT.md).

@@ -9,6 +9,7 @@
   --bg: #f4efe6;
   --surface: #fffdf8;
   --code-bg: #ece5d8;
+  --pre-bg: #faf7f1; /* code blocks: keeps syntax comments >= 4.5:1 */
   --ink: #1c1b1f;
   --muted: #55524d;
   --accent: #a63a22;
@@ -39,6 +40,7 @@
     --bg: #151417;
     --surface: #1f1d22;
     --code-bg: #29262c;
+    --pre-bg: #29262c;
     --ink: #eee8dd;
     --muted: #b5aea3;
     --accent: #f08a6c;
@@ -56,6 +58,7 @@
   --bg: #151417;
   --surface: #1f1d22;
   --code-bg: #29262c;
+  --pre-bg: #29262c;
   --ink: #eee8dd;
   --muted: #b5aea3;
   --accent: #f08a6c;
@@ -160,7 +163,7 @@ code, kbd, pre { font-family: var(--font-mono); font-size: 0.9em; }
 .codeblock { position: relative; }
 .codeblock pre, .prose pre {
   margin: 0; padding: var(--s4) var(--s5); overflow-x: auto;
-  background: var(--code-bg) !important; border: 1px solid var(--hair); border-radius: var(--radius);
+  background: var(--pre-bg) !important; border: 1px solid var(--hair); border-radius: var(--radius);
   font-size: 0.86rem; line-height: 1.65; tab-size: 2;
 }
 @media (max-width: 639.98px) { .codeblock pre { padding-top: 56px; } }

@@ -9,7 +9,7 @@ The public skill contains **no** personal author profile. Each author supplies t
 
 ## Set up your profile
 
-1. Copy the empty [author profile template](https://github.com/atheodosiou/technical-author-skill/blob/v0.7.2/skills/technical-author/assets/templates/author-profile.md) to a private location **outside** the repository and the installed skill.
+1. Copy the empty [author profile template](https://github.com/atheodosiou/technical-author-skill/blob/{{tag}}/skills/technical-author/assets/templates/author-profile.md) to a private location **outside** the repository and the installed skill.
 2. Select representative writing samples you own or are authorized to use. Five to ten is a useful starting point, not a requirement. Include examples in the language and genre you want to produce.
 3. Explicitly authorize the agent to access those files. Exclude confidential employer or customer information.
 4. Ask for calibration, inspect the proposed profile and approve only the changes you agree with.
@@ -64,4 +64,4 @@ Show the proposed diff; do not apply it without approval.
 
 Not every difference becomes a permanent preference. The feedback procedure separates one-off factual corrections, content decisions, genre-specific choices and recurring stylistic preferences. It returns a proposed diff with provenance and confidence. Nothing is persisted without your explicit approval of the content and destination, and a preference never overrides an evidence-based requirement.
 
-Read the full [voice procedure](https://github.com/atheodosiou/technical-author-skill/blob/v0.7.2/skills/technical-author/references/voice.md), [calibration](https://github.com/atheodosiou/technical-author-skill/blob/v0.7.2/skills/technical-author/references/voice-calibration.md) and [feedback](https://github.com/atheodosiou/technical-author-skill/blob/v0.7.2/skills/technical-author/references/voice-feedback.md) references.
+Read the full [voice procedure](https://github.com/atheodosiou/technical-author-skill/blob/{{tag}}/skills/technical-author/references/voice.md), [calibration](https://github.com/atheodosiou/technical-author-skill/blob/{{tag}}/skills/technical-author/references/voice-calibration.md) and [feedback](https://github.com/atheodosiou/technical-author-skill/blob/{{tag}}/skills/technical-author/references/voice-feedback.md) references.
